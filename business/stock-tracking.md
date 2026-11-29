@@ -17,5 +17,9 @@ Send photos: pickup = in, handover photo = proof of delivery; Claude keeps the i
 - Picks up customers' Nu Skin orders himself (e.g. Nu Skin Alam Sutera) and hands them over.
 - An earlier sheet-based in/out tracker wasn't effective (Nov 2026). Record lives in the master Sheet (see AGENTS rule on records).
 
+- Duet "Stock" channel (photos in, Claude analyses and logs) was weighed against its cost on 29 Nov 2026; decision: one stock record (the master stock log sheet + photo folder), entered per day via the HQ Stock tab (free, quick days) or a Claude chat/Project on Sonnet reading the photo (messy days). Duet Stock channel to be retired.
+- Nu Skin stock (e.g. LifePak) sits in a home warehouse; physical counts (stock opname) are logged with Location "Home warehouse", not as new pickups.
+
 ## Log
+- 2026-11-29 — Weekly memory sync: one stock record, HQ Stock tab or Sonnet chat, Duet channel retired, home warehouse opname.
 - 2026-11-27 — Last updated.

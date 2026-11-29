@@ -1,5 +1,7 @@
 # Changelog
 
+2026-11-29 — [claude] weekly memory sync: 1 notes updated
+
 2026-11-29 — [claude] added skills notes
 - 2026-11-29 — [claude] added skills notes: 20 skill playbooks, source backups, skills-overview (Claude Opus 5.5)
 
