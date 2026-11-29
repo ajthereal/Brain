@@ -45,6 +45,7 @@ Live at ajthereal.github.io/hq on iPhone and iPad. Master CRM and monitoring. La
 - Success Together CRM artifact, old Monitoring dashboard artifact, Trip Board artifact, Tiimo, Cloudflare/Supabase plan, empty-chat WhatsApp rule.
 
 ## Log
+- 2026-11-29 — Added Upload Genealogy PDF (parsed on device, checked, saves Monitoring + Genealogy), Today journal card (OK/Edit), Brain note to inbox tab, and automations.gs (free scripts replacing Duet routines, Telegram messages). Duet paused; thinking routines now Claude scheduled tasks on Sonnet.
 - 2026-11-29 — Upload PDF button decided; hq-architecture updated.
 - 2026-11-22 — WhatsApp greetings, IG option, Monitoring rename, Genealogy tab.
 - 2026-11-20 — Calm & soft redesign; Telegram notifications.
