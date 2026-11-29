@@ -1,5 +1,6 @@
 # Changelog
 
+2026-11-29 — [claude] weekly memory sync
 2026-11-29 — [claude] weekly memory sync: 1 notes updated
 
 2026-11-29 — [claude] added skills notes
