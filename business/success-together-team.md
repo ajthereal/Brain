@@ -1,0 +1,47 @@
+---
+type: topic
+status: active
+updated: 2026-11-29
+summary: AJ's Success Together leadership, goals, volume rules, monitoring and team habits (incl. ST Team Dashboard name mappings).
+aliases: [ST team, ST26, ST Team Dashboard]
+links: ["[[success-together-system]]", "[[hq]]", "[[lucky-melita]]", "[[jeffrey-nova]]", "[[alvacy-website]]", "[[zoom-room]]", "[[recomp-club]]"]
+---
+# Success Together team and goals
+
+> AJ's Success Together leadership, goals, volume rules, monitoring and team habits (incl. ST Team Dashboard name mappings).
+
+## Now
+Goal: COE1 by 2028. Team growth +10% minimum / +20% stretch per month. Monitoring now lives in HQ ([[hq]]); volume PDF upload button planned (29 Nov 2026).
+
+## Detail
+## Leaders and events
+- Diamond leaders: Lucky Melita and Jeffrey Nova ([[lucky-melita]], [[jeffrey-nova]]); they join RCP Zoom as panelists, AJ hosts, so all three count as always attending.
+- MVP SRD is a special class only for Ruby+ leaders.
+- Registered and paid for the ST26 Impact Convention in Kuala Lumpur (13-15 Nov 2026); keeps a list of team members to influence to register.
+- RCP = Ruby Creation Program; Novalia Sutjiady teaches its Namelist and Invite session. "QBR" = qualifying BR (same as the "Chasing BR" tag).
+- GlobalTNF (Singapore, founder Clinton Zheng; coach Bibi Goh @bgjmx) is a smaller team within his global #successtogether team that built its own public brand/system.
+- Planning his own group brand (global/English-first, managed personally GlobalTNF-style); name undecided; Claude as web programmer/designer/maintainer ([[alvacy-website]], [[recomp-club]]).
+- Does not use Slack; his team does not work like a traditional company.
+- Does not want sidelines to know about each other's business ([[zoom-room]]).
+
+## Goals and numbers
+- Be COE1 by 2028 (a goal, not a hard deadline); ladder by cumulative commission: COE1 $1M, COE2 $5M, COE3 $10M, COE4 $20M, COE5 $50M.
+- Team growth goal: each month vs previous at +10% minimum, +20% stretch, tracked for organization, personal and per leg. Business compounds, so projections compound.
+- Commission is roughly 5% of team TOV; TOV treated as roughly USD.
+- Personal 10,000 points: PSV in a single calendar month from closings under his own personal closing (TRME = 1000 PSV, Duo = 1000, Reset = 500; i.e. 10 TRME-equivalent sets); aimed for years, not yet hit.
+- Team habit (Nov 2026): 3,000 points before the 12th, and 10K for each leader every month (earlier Oct 2026 framing: everyone at 3,000 before the 14th, with early warning for slow movers). Per-person numbers pulled daily.
+- Monthly personal goal per key leader he monitors; daily "Monitoring AJ" WhatsApp report to uplines (TOV history, org goal, each leg and person vs goal).
+- Oct 2026 org goal TOV was 88K; 8 Oct reference snapshot TOV 9,259.
+- Team runs daily, weekly and monthly meetings plus conventions; AJ monitors attendance at all of them.
+
+## Monitoring process
+- Team Genealogy PDF from the Nu Skin site; he sends it daily (manual). 29 Nov 2026: chose an "Upload PDF" button in HQ's Monitoring tab so he uploads it himself (Duet too costly). Old Monitoring/ST Team Dashboard artifact is retired. Data lives in the Sheet teamdata tab ([[hq]]).
+- Name mappings (Genealogy name = coach label): Emanuella Tamara = Jevon Lala; Tien Vanny Setiawan = William Tien; PT Pelita Berkat Lestari = Lucky Melita; PT Cahaya Kasih Jaya = Jeffrey Nova; Damai Putra Fitryan = Damai Cathy; Yovita Amanda = Daniel Yovita; Cindy Andrina Halim = Jerry Cindy; Sifra Treisa = Michael Sifra; Daniel Thomas Suryadisastra = Daniel Evilin.
+- Emanuella is a coach on his team.
+- Plans to teach Claude the system from transcripts of team sessions ([[success-together-system]]).
+
+## Log
+- 2026-11-29 — Upload PDF button chosen for volume updates.
+- 2026-11-26 — Leadership note updated.
+- 2026-11-03 — Monitoring artifact retired; HQ is master.
+- 2026-10-12 — ST Team Dashboard started; name mappings recorded.

@@ -1,0 +1,54 @@
+---
+type: project
+status: active
+updated: 2026-11-29
+summary: AJ's all-in-one work app: GitHub Pages web app (repo ajthereal/hq) + Google Sheet via Apps Script. Merged from 5 memory notes.
+aliases: [HQ, AJ HQ, Namelist, Lists tab, HQ Today]
+links: ["[[crm]]", "[[people-tree]]", "[[travel-itinerary-app]]", "[[worship-app]]", "[[success-together-team]]", "[[go-pro-philosophy]]", "[[quiz-leads]]"]
+---
+# HQ (personal work app)
+
+> AJ's all-in-one work app: GitHub Pages web app (repo ajthereal/hq) + Google Sheet via Apps Script. Merged from 5 memory notes.
+
+## Now
+Live at ajthereal.github.io/hq on iPhone and iPad. Master CRM and monitoring. Latest (29 Nov 2026): add "Upload PDF" button in Monitoring tab for the Team Genealogy PDF. Newest decisions win; superseded items are marked.
+
+## Detail
+## Architecture (current)
+- HQ = the app in GitHub repo ajthereal/hq (public repo; never put team names/volumes in it). Earlier claude.ai "HQ" artifact was only the mockup; Success Together CRM artifact is the old CRM.
+- No Supabase, no Cloudflare (dropped 31 Oct 2026). GitHub Pages plus a Google Sheet via Apps Script. Plain HTML/CSS/JS in one index.html, no build step; also apps-script.gs, sw.js, manifest.webmanifest, icons/, CLAUDE.md (rules), README.md. Small commits with plain messages.
+- Data: Google Sheet "HQ Data" (id in AGENTS.md rule 7) with one tab per kind: tasks, people, habits, habitlog, content, trips, teamdata (plus wsongs/wsets for [[worship-app]], health tabs in private vault). Live file is the larger "HQ Data" in Drive (a second empty one exists, ignore). Apps Script web app is the only API: GET ?token&name=<tab>, POST {token,name,rows} overwrites a tab, plus events from his main Google calendar and adding meetings (default 2 hours).
+- The Apps Script URL and secret token are not in the repo; typed once into HQ's "Hubungkan Google Sheet" screen and stored only on each device. Without the link HQ shows sample data. Device caches tasks, people, content, trips in localStorage.
+- Claude reads and writes data via the Google Sheets connector, not the Apps Script URL (workspace can't reach script.google.com). Tab ids: people 777001, tasks 1958219726. people columns: id, name, stage, tags, market, phone, lastContact, lastOrder, nextDate, nextAction, hot, notes, verify, trmeStart, sponsor, birthday; dates as text yyyy-mm-dd.
+- Blind spots computed in index.html: stages Prospect, Closing, Warming Partner, TRME Active, Partner with no nextDate count as "tanpa follow-up"; Customer or TRME Active whose last order is 25-120 days ago count as reorder window.
+- Reminders in Today = task row with date (yyyy-mm-dd), t, part, ic, c, done. After WhatsApp chats, Claude matches names from screenshots and sets lastContact to that day; write path is the Apps Script people tab or a repo change, never a Claude artifact DB.
+- Team volume: teamdata rows type tov, period yyyy-mm, scope org / personal / leg:<name>, comma-decimal text values, note "per <date>" on the org row. Method: personal = root GSV, each leg = level-1 member's LTSV, org = personal + sum of level-1 LTSV. HQ reads types tov and cfg. Meeting attendance (RCP/MSM/BSE I) goes in as type mtg rows (scope rcp/msm/bse1, period yyyy-mm-dd, note = JSON list of names), feeding the Meetings tab.
+- Phone numbers: never reject short numbers (some are 20 years old); an 8-digit number for someone in Singapore gets +65. Contacts .vcf was matched to fill missing phones (22 Nov 2026).
+
+## Product history and decisions
+- Oct 2026 (superseded by the simple plan): all-in-one personal app uniting PT AHU accounting, CRM, ST Monitoring, Trip Board, Nu Skin VNG page, WhatsApp actions, IG/Threads, YouTube planning, calendar, Bible reading; planned on Supabase + Cloudflare; Tiimo-style design ("I love it", 31 Oct); Today must never hide a task (Tiimo pain point). HQ is for him only, forever. Built by Claude Code on Sonnet, never Opus.
+- 31 Oct 2026: found full setup too complex; "Go ahead" to GitHub Pages + Google Sheet; fresh main branch, old rules wiped.
+- HQ includes a Trips tab; the separate Trip Board artifact is retired ([[travel-itinerary-app]]). Theme choice (Auto/Light/Dark) hidden in settings.
+- 1 Nov 2026 Namelist decisions: every item in Today gets a type-specific checkmark; ticking a person sets lastContact to today, sets next follow-up by stage and logs one history line. Namelist lists: OPP (expected product TRME, Duo, RESET, other), Convention and Meeting (invited/confirmed/came). Per-list checkmark = "done what I wanted in this list"; ticking in a list records contact; un-ticking only undoes. Archiving keeps the person's own follow-up. One person can be on many lists but stays one record.
+- HQ people tab is the single master database (birthday, email, WhatsApp, purchases by date/product for reorders and promo finder). Merge/recheck of people data only when he asks.
+- 4 Nov 2026: daily habit of connecting with at least 3 people; Today's Top 3 fixed for the day, rotates next day. Habits listed as Morning, Noon, Evening.
+- 8 Nov 2026: People stages Namelist, Relationship, Prospect, Closing, TRME Active, Customer, Warming Partner, Partner, Not Now (plain names kept). Warming Partner = next step an ABC & Leverage meeting; Partner = already on Team tab. Closing for a Customer = 90-day TRME onboarding; for a possible Partner = their "yes" (path BR -> 10K -> Ruby; tracking parked).
+- 10-11 Nov 2026: goal consistency in Revenue Generating Activities; most-skipped: posting content and adding new names; "fresh start" button for overdue pile. Layout: Today = one Morning/Noon/Evening schedule (habits, calendar, tasks), then Overdue, No date, Tomorrow, "Anything missed?"; Work tab (this month's numbers, Top 5 people, Follow up, Reorder, Blind spots); on iPad tapping a person opens the right pane. People tab focuses on his own "group" (customers and prospects contributing to personal GV); BRs join Team. "Waiting" section for messaged-but-no-reply.
+- 12 Nov 2026: Library tab for ebooks (Drive folder "eBooks"; "scan my books" = add new files); reader close to Apple Books, no landscape.
+- 20 Nov 2026: approved full "calm & soft" redesign (Tiimo pastels, day rail); tabs Today, People, Team, Library, More; old Work, My Group, Lists live inside People as Focus / My group / Lists (supersedes "never change the look", 1 Nov). Telegram chosen as notification channel: morning plan ~06:45, midday ~13:00, evening wrap ~20:30, quiet when on track.
+- 20 Nov 2026: wants a daily journal (who I met, what I did, what I think, closing / no closing) via an artifact plus skill (hq-journal), since entering items in HQ is hard.
+- 22 Nov 2026: WhatsApp buttons pre-fill one of two alternating Indonesian greetings ("Yooohooo~! [nickname] apa kabarnyaa?!?" / "Haaai~!! [nickname] apa kabarnya kamuu??"); supersedes 11 Nov "empty chat" rule. Instagram message option added for IG-only contacts; nickname entered only on iPad/desktop. Team tab renamed "Monitoring" (now means the HQ tab).
+- 29 Nov 2026: "Upload PDF" button in Monitoring tab; Apps Script writes teamdata rows (replaces Duet/Claude daily update).
+- Family Health tab exists (data in private vault).
+
+## Superseded
+- Success Together CRM artifact, old Monitoring dashboard artifact, Trip Board artifact, Tiimo, Cloudflare/Supabase plan, empty-chat WhatsApp rule.
+
+## Log
+- 2026-11-29 — Upload PDF button decided; hq-architecture updated.
+- 2026-11-22 — WhatsApp greetings, IG option, Monitoring rename, Genealogy tab.
+- 2026-11-20 — Calm & soft redesign; Telegram notifications.
+- 2026-11-12 — Library tab.
+- 2026-11-01 — Namelist and master people decisions.
+- 2026-10-31 — Simplified to GitHub Pages + Sheet.
+- 2026-10-30 — Original plan.

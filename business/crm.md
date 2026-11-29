@@ -1,0 +1,29 @@
+---
+type: spec
+status: active
+updated: 2026-11-29
+summary: Where AJ's CRM lives (HQ Data people tab / HQ) and its rules; the old Success Together CRM artifact is retired.
+aliases: [Success Together CRM, HQ people tab, Business Operating System, OPP Tracker]
+links: ["[[quiz-leads]]", "[[hq]]", "[[success-together-team]]"]
+---
+# CRM (HQ people tab)
+
+> Where AJ's CRM lives (HQ Data people tab / HQ) and its rules; the old Success Together CRM artifact is retired.
+
+## Now
+HQ is the master CRM. Details of the app are in [[hq]]; lead routing in [[quiz-leads]].
+
+## Detail
+- The CRM is the "people" tab of the HQ Data Google Sheet; the old Success Together CRM artifact and Sheets/ChatGPT databases are retired (Success Together CRM no longer used as of 2 Nov 2026).
+- CRM only holds people who registered under AJ's name; people under other coaches stay out (their business; AJ only keeps their data).
+- History: he wanted one master CRM ("one truth") covering leads, customers and customers activated as business partners, with Claude as hands-on agent (follow-ups, retention, promotions, pending closings) in a warm tone; a Claude artifact CRM was chosen first (Oct 2026), then superseded by HQ people. Vania's shared namelist excluded.
+- He dislikes updating CRM himself: tells Claude (or logs via the journal skill) and only browses the page.
+- People stages: Namelist, Relationship, Prospect, Closing, TRME Active, Customer, Warming Partner, Partner, Not Now ([[hq]]).
+- OPP Tracker (abandoned fresh-start attempt) and Team Monitoring Sheets (MAXIFS momentum tracking) were earlier Sheets tools; broader Business Operating System sheets (Dashboard, CRM, Weekly Scoreboard, Customer Tracker, Content Planner) and an Excel productivity workbook also existed. Current stack: Claude for thinking, Google Sheets as control center, Apps Script as integration layer.
+- PT expenses: Telegram bot (Apps Script) retired Oct 2026; receipts now go to Claude, filed in Drive PT_Receipts with a PT accounting sheet (details in the private vault when needed).
+- Wants a business dashboard of current coaching clients, leads funnel and closings.
+
+## Log
+- 2026-11-07 — Merged crm-and-quiz-leads and crm-quiz-leads.
+- 2026-11-02 — Success Together CRM retired.
+- 2026-11-01 — business-operating-system folded in.

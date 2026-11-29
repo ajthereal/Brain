@@ -1,0 +1,42 @@
+name: brain-upkeep
+on:
+  push:
+    branches: [main]
+    paths: ["**.md"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  upkeep:
+    if: ${{ !startsWith(github.event.head_commit.message, '[bot]') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check (fails on errors)
+        run: python3 scripts/brain_tools.py check .
+      - name: Index
+        run: python3 scripts/brain_tools.py index .
+      - name: Changelog
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ -n "$BEFORE" ] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            python3 scripts/brain_tools.py changelog . --since "$BEFORE"
+          else
+            echo "No usable previous revision, skipping changelog"
+          fi
+      - name: Archive
+        run: python3 scripts/brain_tools.py archive .
+      - name: Commit
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "[bot] upkeep"
+            git push
+          else
+            echo "No changes"
+          fi
