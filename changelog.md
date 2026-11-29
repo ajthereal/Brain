@@ -1,5 +1,8 @@
 # Changelog
 
+2026-11-29 — [claude] added skills notes
+- 2026-11-29 — [claude] added skills notes: 20 skill playbooks, source backups, skills-overview (Claude Opus 5.5)
+
 2026-11-29 — [claude] updated jeffrey-nova: couple
 - 2026-11-29 — [claude] updated jeffrey-nova: couple, dr Nova is the wife
 
