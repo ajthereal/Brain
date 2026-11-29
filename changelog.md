@@ -1,4 +1,6 @@
 # Changelog
+
+2026-11-29 — [claude] updated jeffrey-nova: couple
 - 2026-11-29 — [claude] updated jeffrey-nova: couple, dr Nova is the wife
 
 2026-11-29 — [claude] updated profile: three children
