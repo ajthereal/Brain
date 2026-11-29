@@ -27,7 +27,7 @@ Official Nu Skin distributor (Diamond Leader) running the Success Together team 
 - High school at St Aloysius, Bandung. Plays tennis at Aloysius Tennis Club, his alumni club (see [[tennis]]).
 - WhatsApp contact for clients: +62 817 0241 185.
 - Birthday: 24 November 1985.
-- Family: wife and children are in the private vault. Memory said "3 kids, including Jasmine and Jayden (previously noted as two)"; the third child is not named anywhere. Unconfirmed.
+- Family: wife Cynthia and three children (Jayden, Alexander, Jasmine); details are in the private vault.
 - Family cat is called "si Caty".
 - Multi-career and music details: [[music-catalog]], [[songwriting]].
 
