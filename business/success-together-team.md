@@ -1,7 +1,7 @@
 ---
 type: topic
 status: active
-updated: 2026-11-29
+updated: 2026-12-01
 summary: AJ's Success Together leadership, goals, volume rules, monitoring and team habits (incl. ST Team Dashboard name mappings).
 aliases: [ST team, ST26, ST Team Dashboard]
 links: ["[[success-together-system]]", "[[hq]]", "[[lucky-melita]]", "[[jeffrey-nova]]", "[[alvacy-website]]", "[[zoom-room]]", "[[recomp-club]]"]
@@ -33,6 +33,8 @@ Goal: COE1 by 2028. Team growth +10% minimum / +20% stretch per month. Monitorin
 - Monthly personal goal per key leader he monitors; daily "Monitoring AJ" WhatsApp report to uplines (TOV history, org goal, each leg and person vs goal).
 - Oct 2026 org goal TOV was 88K; 8 Oct reference snapshot TOV 9,259.
 - Team runs daily, weekly and monthly meetings plus conventions; AJ monitors attendance at all of them.
+- 1 Dec 2026: Blue Diamond push. His BR count is Lucky + Damai + Daniel Yovita, so he needs 3 new BR for 6 in total (candidates Lisiane, Sandra Beatrix in Bali, Sarah Lidya, Ko David SG). Daniel Yovita dropped BR in Nov and needs BR by 21 Dec, then 10K total TOV as the 10K leg. Damai's Diamond needs 5 BR, one 20K leg and one 10K leg; only Nancy counts as BR under Damai today, the others sit under Nancy, and Nancy's leg must reach at least 20K TOV.
+- 1 Dec 2026: wants his own calendar time for his own 10K and new BR, so December has 2-hour OPP blocks (Tue 10:00, Thu 14:00, Fri 10:00).
 
 ## Monitoring process
 - Team Genealogy PDF from the Nu Skin site; he sends it daily (manual). 29 Nov 2026: chose an "Upload PDF" button in HQ's Monitoring tab so he uploads it himself (Duet too costly). Old Monitoring/ST Team Dashboard artifact is retired. Data lives in the Sheet teamdata tab ([[hq]]).
@@ -41,6 +43,7 @@ Goal: COE1 by 2028. Team growth +10% minimum / +20% stretch per month. Monitorin
 - Plans to teach Claude the system from transcripts of team sessions ([[success-together-system]]).
 
 ## Log
+- 2026-12-01 — Blue Diamond plan, BR count and December OPP blocks recorded.
 - 2026-11-29 — Upload PDF button chosen for volume updates.
 - 2026-11-26 — Leadership note updated.
 - 2026-11-03 — Monitoring artifact retired; HQ is master.
