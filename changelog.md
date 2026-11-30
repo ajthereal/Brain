@@ -1,5 +1,6 @@
 # Changelog
 
+2026-12-01 — Ayu goal: BR and 10K Top Achiever for December, Ruby dropped
 2026-11-29 — [claude] weekly memory sync
 2026-11-29 — [claude] weekly memory sync: 1 notes updated
 
