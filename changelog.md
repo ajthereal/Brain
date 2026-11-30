@@ -1,5 +1,6 @@
 # Changelog
 
+2026-12-01 — Team note: Blue Diamond plan and BR count
 2026-12-01 — Ayu plan doc rewritten for BR and 10K Top Achiever
 2026-12-01 — Ayu goal: BR and 10K Top Achiever for December, Ruby dropped
 2026-11-29 — [claude] weekly memory sync
