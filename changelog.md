@@ -1,5 +1,6 @@
 # Changelog
 
+2026-12-01 — [claude] updated future-ideas: Raspberry Pi kitchen wall display (Claude Opus 5.5)
 2026-12-01 — [claude] added future-ideas: 4 app ideas with mockups
 2026-12-01 — [claude] added future-ideas: 4 app ideas with mockups (Claude Opus 5.5)
 2026-12-01 — Team note: Blue Diamond plan and BR count

@@ -2,7 +2,7 @@
 type: project
 status: paused
 updated: 2026-12-01
-summary: Backlog of app ideas AJ approved to build later; first four mocked up 1 Dec 2026
+summary: Backlog of app ideas AJ approved to build later (4 mocked up 1 Dec 2026) plus a Raspberry Pi kitchen wall display
 aliases: [future ideas, ideas backlog, app ideas]
 links: [hq, jfam, worship-app]
 ---
@@ -21,5 +21,8 @@ AJ's take (1 Dec 2026): "all these is great idea", put them into future ideas.
 3. **Home & Car Vault** (JFam tab): upcoming deadlines (Ertiga pajak, service, warranties) on top; folders Car (STNK, BPKB, service log), Home (warranties, manuals), Family IDs, School; "Snap a document". No ID numbers stored as text in the vault notes.
 4. **Family Devotion** (JFam tab): weekly done-dots, daily verse, one question for the kids, prayer list with answered prayers, "We did it today". Can share data with [[worship-app]].
 
+5. **Kitchen wall display (DIY Skylight)**: Raspberry Pi 5 (2–4 GB) + 10.1" Touch Display 2 (portrait), official 27 W power supply, 32 GB microSD, wall mount. Shows [[jfam]] full-screen (kiosk mode), auto-starts after power cuts, dims at night, shows a plain message if Wi-Fi or JFam fails, photo slideshow when idle. No computer needed: Pi 5 network install (Ethernet + USB keyboard, hold Shift). AJ is happy to do the setup with Claude guiding. Inspiration: NetworkChuck's Harry Potter-themed build.
+
 ## Log
+- 2026-12-01 — Added idea 5: kitchen wall display on Raspberry Pi (Claude)
 - 2026-12-01 — Created with the first four ideas and their mockups (Claude)
