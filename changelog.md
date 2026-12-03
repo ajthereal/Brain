@@ -1,3 +1,6 @@
+2026-12-03 — [claude] added st-client-app spec
+- 2026-12-03 — [claude] added st-client-app spec: roles, journey, screens, data model, photo storage, milestones (Claude Sonnet 5.5)
+
 # Changelog
 
 2026-12-01 — [claude] updated future-ideas: Raspberry Pi kitchen wall display
