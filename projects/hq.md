@@ -1,7 +1,7 @@
 ---
 type: project
 status: active
-updated: 2026-11-29
+updated: 2026-12-03
 summary: AJ's all-in-one work app: GitHub Pages web app (repo ajthereal/hq) + Google Sheet via Apps Script. Merged from 5 memory notes.
 aliases: [HQ, AJ HQ, Namelist, Lists tab, HQ Today]
 links: ["[[crm]]", "[[people-tree]]", "[[travel-itinerary-app]]", "[[worship-app]]", "[[success-together-team]]", "[[go-pro-philosophy]]", "[[quiz-leads]]"]
@@ -53,3 +53,25 @@ Live at ajthereal.github.io/hq on iPhone and iPad. Master CRM and monitoring. La
 - 2026-11-01 — Namelist and master people decisions.
 - 2026-10-31 — Simplified to GitHub Pages + Sheet.
 - 2026-10-30 — Original plan.
+
+## Audit 2026-12-03 (read-only code review)
+
+Checked: `node --check` on all 28 js files and sw.js passes; a headless Chromium load of index.html at 390px and a click through the main tabs gave zero page errors; a scan of every called function against the loaded scripts found nothing undefined; script order in index.html matches SHELL in sw.js; every frontend action (pushsub, pushtest, syncbooks, event, teamupdate, teamfocus, journalupdate, inboxadd, stockadd) and GET name (_info, _rec, _waudio, _file, stocklog, events) has a handler in apps-script.gs doPost/doGet. Not tested on a real iPhone or against the live Apps Script.
+
+### Critical (breaks or loses data)
+- None verified. The empty-write guard (apps-script.gs:~121 `empty-refused`) and the device-side PEND/DIRTY queue (js/sync.js:7) protect against data loss.
+
+### Should fix
+- sw.js:2 — install precache uses `c.add(u).catch(()=>{})`, which reads the browser HTTP cache (GitHub Pages caches ~10 min), so a new `V` can store old files, and failed files are skipped silently. Fix: `c.add(new Request(u,{cache:'reload'}))`, and log or retry failures.
+- css/app.css:131 and css/app.css:189 — `100vh` is taller than the visible area in iOS Safari, so the pager and timeline overflow under the toolbar. Fix: use `100dvh` (already used at lines 97 and 212).
+
+### Quick wins
+- js/boot.js:6, js/content.js:49, js/library.js:119, 121, 143, 596 — empty `.catch(function(){})` hides failures against the "say why" rule. Fix: show a short toast (service worker, content refresh, library covers and file list).
+- README.md:41 — names the Supabase project. Fix: say "the HQ push project" instead.
+
+### Security / public-repo exposure
+- No tokens, VAPID private key or push secret in the repo; TOKEN, HQP_URL, HQP_SECRET and NOTION_TOKEN are placeholders (apps-script.gs:5, notify.gs:12-13, notion-sync.gs:6). Git history is a single commit, with no earlier secret.
+- apps-script.gs:175-177, 379 and 378 — real Drive folder IDs (ebooks, meeting recordings, worship audio, stock) and the stock Sheet ID. Fix: move to Script Properties and keep sharing private.
+- automations.gs:33 (quiz Leads Sheet ID) and notion-sync.gs:7 (Notion database ID). Fix: move to Script Properties.
+- supabase/hq-push/index.ts:10 — SHA-256 of the push secret is public. Safe only because the secret is a random VAPID key; do not ever reuse a guessable secret. automations.gs:207-208 lists the bank statement sender addresses (shows which banks AJ uses).
+- No personal team names or volumes found in js, gs, html or md files (js/sample.js uses generated names).
