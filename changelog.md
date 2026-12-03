@@ -1,3 +1,6 @@
+# Changelog
+
+2026-12-03 — [claude] updated st-client-app spec: Sharia set, Google Form submission
 2026-12-03 — [claude] updated st-client-app spec
 - 2026-12-03 — [claude] updated st-client-app spec: Sharia = second photo set, challenge via Nu Skin Google Form (Claude Opus)
 2026-12-03 — [claude] added hq audit 2026-12-03
