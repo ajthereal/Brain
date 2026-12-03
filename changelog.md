@@ -1,3 +1,5 @@
+2026-12-03 — [claude] updated st-client-app spec
+- 2026-12-03 — [claude] updated st-client-app spec: Sharia = second photo set, challenge via Nu Skin Google Form (Claude Opus)
 2026-12-03 — [claude] added hq audit 2026-12-03
 - 2026-12-03 — [claude] added hq audit 2026-12-03: dated section in projects/hq.md (0 critical, 2 should fix, 2 quick wins, security notes) (Claude Sonnet 5.5)
 2026-12-03 — [claude] added st-client-app spec

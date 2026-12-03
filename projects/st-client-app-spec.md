@@ -92,7 +92,7 @@ Math per client over 90 days (assuming 2 meal photos a day, 5 reviews):
 - Meals: 180 x 80 KB = 14.4 MB.
 - Weigh-in posts and misc: about 2 MB.
 - Total about 25 MB per client, so about 40 clients per 1 GB.
-Savings levers, in order: (1) Sharia version generated on demand from the original, not stored twice (saves about 3 MB per client); (2) recompress meal photos to 640 px at 50 KB after day 90 (saves about 5 MB); (3) delete meal photos older than 60 days after close, keep review photos forever; (4) cap Prysm and extra photos. With 1 to 3 applied, about 12 to 15 MB per client, about 70 clients on free tier. Monitor usage in-app for admin; warn at 70 percent and tell AJ plainly, never fail silently. If the limit is ever near, move old review photos to Cloudflare R2 or Google Drive (free) rather than Supabase Pro.
+Sharia photos are a second set the client shoots (AJ, 3 Dec 2026), so they are stored and counted above. Savings levers, in order: (1) Sharia set kept at 1080 px, quality 0.7; (2) recompress meal photos to 640 px at 50 KB after day 90 (saves about 5 MB); (3) delete meal photos older than 60 days after close, keep review photos forever; (4) cap Prysm and extra photos. With 1 to 3 applied, about 18 to 20 MB per client, about 50 clients on free tier. Monitor usage in-app for admin; warn at 70 percent and tell AJ plainly, never fail silently. If the limit is ever near, move old review photos to Cloudflare R2 or Google Drive (free) rather than Supabase Pro.
 
 ### 6. Milestones
 - M1 (done, live): login, clients, reviews, feed, comments and reactions, checklist, charts, photos, helpers, push subscription plumbing.
@@ -100,7 +100,7 @@ Savings levers, in order: (1) Sharia version generated on demand from the origin
   - AI Omron photo reading (Gemini via functions/ai): read 7 values, show them for the coach to confirm, store raw output. Face must be in frame.
   - AI plate check on meals (no calorie counting, only plate quality feedback).
   - Notifications: review due, new coach comment, missed days, via functions/notify; also HQ push through the same function.
-  - Nu Skin 90-day challenge pack: collects required photos (including Sharia versions) and numbers into one export.
+  - Nu Skin 90-day challenge pack: the coach enters it into Nu Skin's web Google Form (AJ, 3 Dec 2026). The app shows a copy-ready pack: each number with a Copy button in the form's field order, Sharia photos downloadable for upload, and a 'Submitted' tick with date.
   - Day-90 lifestyle step: LifePak + Marine Omega minimum, repeat reminders.
   - Before/after share card (shareable image with #transformwithST as main branding).
 - M3 (proposed):
@@ -111,8 +111,8 @@ Savings levers, in order: (1) Sharia version generated on demand from the origin
 - M4 (ideas): coach analytics (which clients are slipping), multilingual later if ever needed, Prysm scan import.
 
 ## Open questions for AJ
-1. Sharia version of the photos: is it a second set the client shoots, or can we generate it from the originals (cropped or covered)? This decides the storage math.
-2. Will the Nu Skin challenge pack be submitted by the coach by hand from an export, or does AJ want in-app one-tap sharing?
+1. (Answered 3 Dec: Sharia photos are a second set the client shoots.)
+2. (Answered 3 Dec: submission is by entering into Nu Skin's web Google Form.) Follow-up: send the form link or screenshots of its fields so the pack can match its order.
 3. Free-tier ceiling: at about 40 to 70 clients, where should old photos go (R2, Drive) and who is the cut-off for deleting meal photos after day 90?
 4. Should clients be allowed to see coach-only notes or Prysm results?
 5. Who can close day 90 and trigger the lifestyle step: coach only, or helper too?
@@ -120,4 +120,5 @@ Savings levers, in order: (1) Sharia version generated on demand from the origin
 7. Should the leaderboard in M3 show real names or only first names and initials?
 
 ## Log
+- 2026-12-03 — AJ answered: Sharia = second photo set; challenge submitted via Nu Skin's web Google Form. Storage math and M2 pack updated (Claude Opus).
 - 2026-12-03 — Spec created from AJ's stated decisions and a read-only skim of ajthereal/alvacy /app (Claude Sonnet 5.5).
