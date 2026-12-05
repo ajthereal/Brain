@@ -1,5 +1,6 @@
 # Changelog
 
+2026-12-05 — [claude] added jayden-game: pointer note for The Boss Rooms (Game Studio + mini-engine), how to resume in a new chat (Claude Sonnet 5.5)
 2026-12-03 — [claude] updated st-client-app spec: Sharia set, Google Form submission
 2026-12-03 — [claude] updated st-client-app spec
 - 2026-12-03 — [claude] updated st-client-app spec: Sharia = second photo set, challenge via Nu Skin Google Form (Claude Opus)
