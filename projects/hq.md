@@ -1,7 +1,7 @@
 ---
 type: project
 status: active
-updated: 2026-12-03
+updated: 2026-12-06
 summary: AJ's all-in-one work app: GitHub Pages web app (repo ajthereal/hq) + Google Sheet via Apps Script. Merged from 5 memory notes.
 aliases: [HQ, AJ HQ, Namelist, Lists tab, HQ Today]
 links: ["[[crm]]", "[[people-tree]]", "[[travel-itinerary-app]]", "[[worship-app]]", "[[success-together-team]]", "[[go-pro-philosophy]]", "[[quiz-leads]]"]
@@ -43,8 +43,16 @@ Live at ajthereal.github.io/hq on iPhone and iPad. Master CRM and monitoring. La
 
 ## Superseded
 - Success Together CRM artifact, old Monitoring dashboard artifact, Trip Board artifact, Tiimo, Cloudflare/Supabase plan, empty-chat WhatsApp rule.
+- 30 Nov–1 Dec: Blind spots renamed "Relationship Reconnect" (plus "Need to know") in People > Focus; quick-add task field on Today; Telegram meeting brief 15 min before meetings and text-to-task via bot. AJ finds Today's "Needs you" redundant (limited to 3 people); follow-ups live only in Relationship Reconnect. Not-actionable people get Next action starting with "Waiting".
+- 1 Dec: Monitoring tab redone (BR goals and GSV, TOV pace, Rising list as teamdata type rising, non-BR alignment names as type gnode, monthly goals in the mon tree row, month switcher). Red/green sync dot on every Menu button; sync gets 20 s with retries before any error notice. 5 Dec: hard personal GSV deadlines as teamdata type pdl (3K by 7 Dec, 10K by 14 Dec), shown in Monitoring and as a nudge, not as phone reminders.
+- 1 Dec: Content tab syncs automatically with the Notion Pipeline database (Apps Script to Notion, no Claude), with a kanban to control Status. Library: Listen uses the iOS Spoken Content voice (no picker in HQ; plain read-aloud, silent-mode fixes dropped 4 Dec); "Sync books" button scans the Drive eBooks folder (new books go on shelf New; needs library-sync file and syncbooks line in doPost).
+- 1 Dec: people memory: hidden "encounters" tab in HQ Data (id, date, pid, name, place, city, looks, talked, via, tags, raw), for Claude only, logged by chatting in the pinned Claude Project "Log" on Sonnet. HQ Namelists cleaned to three: this month's new-people list, buyers of the last 3 months, past customers to reorder. December challenge: 5 new names a day (155).
+- 2 Dec: genealogy PDFs are renamed yyyymmddhhmm, one snapshot per day (last upload) is enough; his own LTSV is not printed so it is counted from everyone under him. Purchase logging in HQ is dropped in favour of free-text orders analysed by Claude on request. AJHQ Apps Script has over 50 Script properties, so new ones must be set by a small PropertiesService function.
+- 3–4 Dec: code split out of index.html; five Impeccable fix packs approved and pushed; push notifications through a small function in the ST app's Supabase project (exception to no-Supabase), one notification at a time, no quiet hours.
+- 6 Dec: pushes arriving in a burst were bad. Only new quiz/Threads leads (live), meeting briefs, failures and "Genealogy PDF is old" buzz; everything else goes quietly into a new Chat tab (notification history) that replaces Telegram for outbound messages. Also wants a Leads tab in HQ to work his own quiz leads, built on HQ people rows (see [[quiz-leads]]).
 
 ## Log
+- 2026-12-06 — weekly memory sync: HQ decisions 30 Nov–6 Dec (Reconnect, Monitoring, Chat tab, notifications, people memory)
 - 2026-11-29 — Added Upload Genealogy PDF (parsed on device, checked, saves Monitoring + Genealogy), Today journal card (OK/Edit), Brain note to inbox tab, and automations.gs (free scripts replacing Duet routines, Telegram messages). Duet paused; thinking routines now Claude scheduled tasks on Sonnet.
 - 2026-11-29 — Upload PDF button decided; hq-architecture updated.
 - 2026-11-22 — WhatsApp greetings, IG option, Monitoring rename, Genealogy tab.

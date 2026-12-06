@@ -1,7 +1,7 @@
 ---
 type: project
 status: active
-updated: 2026-11-29
+updated: 2026-12-06
 summary: AJ's alvacy.com site on GitHub Pages (repo ajthereal/alvacy), funnel, product pages and coach pages; Claude is sole maintainer.
 aliases: [alvacy.com]
 links: ["[[quiz-leads]]", "[[zoom-room]]", "[[recomp-club]]", "[[brand-identity]]", "[[free-audience-tools]]"]
@@ -31,8 +31,12 @@ links: ["[[quiz-leads]]", "[[zoom-room]]", "[[recomp-club]]", "[[brand-identity]
 - Personal profile page alvacy.com/transformwithAJ (built Oct 2026). Core message: IF, keto, exercise etc. aren't enough because the real issue is aging; ageLOC TRMe is the main answer (metabolism and aging, with nutrition and supplements); his coaching is the differentiator (anti-aging, science-based); compare against exercise, IF, OMAD, dokter gizi, klinik slimming/dokter kecantikan, GLP-1.
 - Product pages: alvacy.com/trme (usable by all coaches, WhatsApp follows the inviting coach), /retinol (ageLOC Tru Face Peptide Retinol Complex, 3 Nov), /lifepak (LifePak Nano+ vs Tablet, 4 Nov), /products hub (Wellness and Beauty; grows daily; Nu Skin and Pharmanex only). No prices on these pages; should show up on Google.
 - Other pages: /zoom ([[zoom-room]]), /leads (coach portal), /aj (body-age test link). He wants to explain coach tools to older uplines; plans for a certification and website never got going before.
+- 27 Nov: chose the "The Scale" design over Cloudlight. 3 Dec: wants alvacy.com more premium than The Scale and picked the Editorial direction (off-white, navy serif headlines, orange italic accent, like his IG carousels); hates the dark-navy "Night Clinic" look; all site copy free of AI-sounding writing; adding his YouTube. Going ahead with the Editorial redesign across the site.
+- 20 Nov: all info about alvacy.com and its Apps Scripts to live on one Notion page "alvacy.com · Website & Apps Script" under AJ's HQ.
+- Nov: product pages /trme, /retinol (Tru Face Peptide Retinol Complex) and /lifepak, plus a /products hub; no prices on these pages, recommendations only Nu Skin and Pharmanex split into Wellness and Beauty, to grow daily.
 
 ## Log
+- 2026-12-06 — weekly memory sync: Editorial redesign, Notion page, product pages
 - 2026-11-27 — The Scale chosen.
 - 2026-11-20 — Notion page for site and scripts.
 - 2026-11-04 — /lifepak and /products.

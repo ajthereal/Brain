@@ -1,7 +1,7 @@
 ---
 type: topic
 status: active
-updated: 2026-11-29
+updated: 2026-12-06
 summary: AJ's visual identity, colors, style and hashtags, plus design rules (never AI slop).
 aliases: []
 links: ["[[alvacy-website]]", "[[content-overview]]"]
@@ -23,8 +23,10 @@ Public branding is the team #transformwithST first, product second. Alvacy.com s
 - Oct 2026: refreshing the design system; leaned toward a light Bevel-inspired "Cloudlight" direction (white canvas, pale cards, color only in data) but found it too deep navy; wanted lighter, softer blue, orange accent still welcome.
 - Nov 2026: dropped cream/handwritten-style Instagram carousels; chose "Editorial serif" for carousels (serif headline, one italic orange accent word, slightly off-white background); saved as the aj-carousel-editorial skill.
 - 27 Nov 2026: chose "The Scale" design for alvacy.com over Cloudlight (superseding the Oct decision for the site).
+- Dec: wants his design system redone (drifted from videos and carousels); apps must look premium, functional with character (Town app as reference). Team brand reads "transform with ST" / #transformwithST, never "Transform" alone or "by ST".
 
 ## Log
+- 2026-12-06 — weekly memory sync: design system redo
 - 2026-11-27 — alvacy.com moves to The Scale.
 - 2026-11 — Editorial serif carousels chosen.
 - 2026-10 — Cloudlight explored.

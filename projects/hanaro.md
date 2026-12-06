@@ -1,7 +1,7 @@
 ---
 type: project
 status: active
-updated: 2026-11-29
+updated: 2026-12-06
 summary: Family money app (repo Hanaro): expense, bank balance and credit-card tracking, replacing YNAB. Design and product decisions only.
 aliases: [budget app, Hanaro, YNAB clone]
 links: ["[[hq]]"]
@@ -23,8 +23,10 @@ Financial specifics (balances, loans, household needs) live in the private vault
 - Receipts: every receipt photo goes to the existing PT receipt _inbox folder in Drive (unchanged), no billable question; a separate PT finance app will consume them. PT-filed expense still counts as family spending too; no judging deductibility.
 - UX: YNAB-style Add screen with calculator keypad (slides away on scroll, returns on amount tap), category picker (Suggested, Pinned, grouped, search), GPS-predicted payee/category, instant appearance of wife's entries, bank-email confirmation as failsafe; unpaid card charges grouped with one end-of-day reminder; payee list; cached data shown instantly with background refresh; Home shows what they spend each day (not "Safe to spend per day"), excluding PT/business accounts; foreign-currency expenses must work normally overseas; held pass-through money (convention tickets, customer orders) tracked separately and extendable; separate web/desktop dashboard for monthly/yearly planning in the same design language; YNAB history import for continuity and payee suggestions.
 - 15 Nov budget decisions: tabs Home, Budget, Spending, Activity, Account; Home shows left to spend this month plus per category; budget per YNAB category with rollover; fill order follows Ramsey Solutions with debt snowball; PT -> personal transfer is budget income; KUR stays outside the budget.
+- 1 Dec: AJ isn't using Hanaro (most expenses arrive automatically from bank emails) and says the real issue is not the app; Hanaro is parked for now.
 
 ## Log
+- 2026-12-06 — weekly memory sync: Hanaro parked
 - 2026-11-15 — Budget structure decisions.
 - 2026-11-14 — New direction; YNAB paused.
 - 2026-11 — Name Hanaro chosen; replace YNAB decision.
