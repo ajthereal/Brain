@@ -1,5 +1,6 @@
 # Changelog
 
+2026-12-06 — [claude] weekly memory sync
 2026-12-06 — [claude] weekly memory sync: 22 notes updated
 2026-12-05 — [claude] added jayden-game: pointer note for Jayden's game and mini-engine
 2026-12-05 — [claude] added jayden-game: pointer note for The Boss Rooms (Game Studio + mini-engine), how to resume in a new chat (Claude Sonnet 5.5)
