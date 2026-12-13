@@ -19,6 +19,10 @@ links: [alvacy-website, hq, quiz-leads, success-together-team, product-knowledge
 - Open questions for AJ are at the bottom.
 
 ## Detail
+### Latest decisions
+- 8 Dec: every client gets daily push reminders: breakfast in the morning, lunch, and TrimShake at 5pm.
+- 13 Dec: next phase (status check, finish M2, stress test, polish) handed to Duet in its own channel "st-apps", to use Duet's free weekly promo credit (until 8 Jan 2027).
+
 
 ### 1. Roles and permissions
 | Role | Can do | Cannot do |
@@ -120,6 +124,7 @@ Sharia photos are a second set the client shoots (AJ, 3 Dec 2026), so they are s
 7. Should the leaderboard in M3 show real names or only first names and initials?
 
 ## Log
+- 2026-12-13 — weekly memory sync: daily reminders wish and Duet handover
 - 2026-12-13 — M2 finished: challenge pack Copy buttons (order is a guess until AJ sends the form fields), Submitted tick, Modest photo ZIP, review-due and missed-days push at 08:00 (remind slot daily), reminder texts without emoji, account function source in repo. Photos shrunk (meals 640 px q0.6, body 1080 px q0.7, Omron 960 px q0.7). Stress test (20 coaches, 150 clients, 90 days, test data deleted): database 12 to 53 MB, fine; leader feed queries 0.7 to 1.4 s each because read policies check each row; photo storage about 28 MB per client after shrinking, so the free 1 GB holds about 35 clients at a time. Fast read policies and foreign-key indexes need AJ's yes (Claude Opus).
 - 2026-12-03 — AJ answered: Sharia = second photo set; challenge submitted via Nu Skin's web Google Form. Storage math and M2 pack updated (Claude Opus).
 - 2026-12-03 — Spec created from AJ's stated decisions and a read-only skim of ajthereal/alvacy /app (Claude Sonnet 5.5).

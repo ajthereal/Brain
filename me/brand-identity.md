@@ -1,7 +1,7 @@
 ---
 type: topic
 status: active
-updated: 2026-12-06
+updated: 2026-12-13
 summary: AJ's visual identity, colors, style and hashtags, plus design rules (never AI slop).
 aliases: []
 links: ["[[alvacy-website]]", "[[content-overview]]"]
@@ -24,8 +24,10 @@ Public branding is the team #transformwithST first, product second. Alvacy.com s
 - Nov 2026: dropped cream/handwritten-style Instagram carousels; chose "Editorial serif" for carousels (serif headline, one italic orange accent word, slightly off-white background); saved as the aj-carousel-editorial skill.
 - 27 Nov 2026: chose "The Scale" design for alvacy.com over Cloudlight (superseding the Oct decision for the site).
 - Dec: wants his design system redone (drifted from videos and carousels); apps must look premium, functional with character (Town app as reference). Team brand reads "transform with ST" / #transformwithST, never "Transform" alone or "by ST".
+- In #transformwithST material the team's own client health results (e.g. hypertension, diabetes improvements) may be stated; Nu Skin and Pharmanex are not named there.
 
 ## Log
+- 2026-12-13 — weekly memory sync: health-result claims rule
 - 2026-12-06 — weekly memory sync: design system redo
 - 2026-11-27 — alvacy.com moves to The Scale.
 - 2026-11 — Editorial serif carousels chosen.

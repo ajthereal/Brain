@@ -1,7 +1,7 @@
 ---
 type: project
 status: active
-updated: 2026-12-06
+updated: 2026-12-13
 summary: AJ's pending setup checklist (Apps Script updates); tick off only when verified done.
 aliases: [setup checklist, pending setup]
 links: ["[[hq]]"]
@@ -14,6 +14,10 @@ links: ["[[hq]]"]
 - AJHQ notify: delete the line starting `if (!opts.urgent && hqpQuiet_())` and save (no redeploy) so notifications send at night.
 - AJHQ: test a same-day Genealogy PDF re-upload.
 - AJHQ: library-sync file, syncbooks line in doPost and a new deployment for Library "Sync books" (may already be done; verify).
+- 10 Dec, Hanaro: merged Apps Script deployed and capture sync running; still verify the first card charge shows as a "charge" row in Sheet tab Notifs and the 21:00 evening row appears.
+- 8 Dec, AJHQ: add new file "jfam" (jfam.txt) and the jfappend line in doPost below the syncbooks line, then New version deploy (verify: JFam no longer shows "Old save method").
+- 5 Dec note still open for the notify quiet-hours line.
 
 ## Log
+- 2026-12-13 — weekly memory sync: Hanaro and JFam items
 - 2026-12-06 — Note created by weekly memory sync.

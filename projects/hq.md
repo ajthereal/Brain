@@ -1,7 +1,7 @@
 ---
 type: project
 status: active
-updated: 2026-12-06
+updated: 2026-12-13
 summary: AJ's all-in-one work app: GitHub Pages web app (repo ajthereal/hq) + Google Sheet via Apps Script. Merged from 5 memory notes.
 aliases: [HQ, AJ HQ, Namelist, Lists tab, HQ Today]
 links: ["[[crm]]", "[[people-tree]]", "[[travel-itinerary-app]]", "[[worship-app]]", "[[success-together-team]]", "[[go-pro-philosophy]]", "[[quiz-leads]]"]
@@ -50,8 +50,11 @@ Live at ajthereal.github.io/hq on iPhone and iPad. Master CRM and monitoring. La
 - 2 Dec: genealogy PDFs are renamed yyyymmddhhmm, one snapshot per day (last upload) is enough; his own LTSV is not printed so it is counted from everyone under him. Purchase logging in HQ is dropped in favour of free-text orders analysed by Claude on request. AJHQ Apps Script has over 50 Script properties, so new ones must be set by a small PropertiesService function.
 - 3–4 Dec: code split out of index.html; five Impeccable fix packs approved and pushed; push notifications through a small function in the ST app's Supabase project (exception to no-Supabase), one notification at a time, no quiet hours.
 - 6 Dec: pushes arriving in a burst were bad. Only new quiz/Threads leads (live), meeting briefs, failures and "Genealogy PDF is old" buzz; everything else goes quietly into a new Chat tab (notification history) that replaces Telegram for outbound messages. Also wants a Leads tab in HQ to work his own quiz leads, built on HQ people rows (see [[quiz-leads]]).
+- 9 Dec: HQ People gets a shortcut button that opens the Log Claude project (chosen over a built-in chat on the paid API). Log instructions stay short; Claude asks once for a missing key detail. He also journals there and expects people, to-dos and journal entries to be filed without explaining.
+- When adding or updating people (e.g. from Instagram screenshots), always fill the ig column, especially without a phone number, so Message opens their Instagram DM.
 
 ## Log
+- 2026-12-13 — weekly memory sync: Log shortcut button, ig column rule
 - 2026-12-06 — weekly memory sync: HQ decisions 30 Nov–6 Dec (Reconnect, Monitoring, Chat tab, notifications, people memory)
 - 2026-11-29 — Added Upload Genealogy PDF (parsed on device, checked, saves Monitoring + Genealogy), Today journal card (OK/Edit), Brain note to inbox tab, and automations.gs (free scripts replacing Duet routines, Telegram messages). Duet paused; thinking routines now Claude scheduled tasks on Sonnet.
 - 2026-11-29 — Upload PDF button decided; hq-architecture updated.

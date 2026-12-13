@@ -1,7 +1,7 @@
 ---
 type: project
 status: active
-updated: 2026-12-06
+updated: 2026-12-13
 summary: AJ's alvacy.com site on GitHub Pages (repo ajthereal/alvacy), funnel, product pages and coach pages; Claude is sole maintainer.
 aliases: [alvacy.com]
 links: ["[[quiz-leads]]", "[[zoom-room]]", "[[recomp-club]]", "[[brand-identity]]", "[[free-audience-tools]]"]
@@ -34,8 +34,10 @@ links: ["[[quiz-leads]]", "[[zoom-room]]", "[[recomp-club]]", "[[brand-identity]
 - 27 Nov: chose the "The Scale" design over Cloudlight. 3 Dec: wants alvacy.com more premium than The Scale and picked the Editorial direction (off-white, navy serif headlines, orange italic accent, like his IG carousels); hates the dark-navy "Night Clinic" look; all site copy free of AI-sounding writing; adding his YouTube. Going ahead with the Editorial redesign across the site.
 - 20 Nov: all info about alvacy.com and its Apps Scripts to live on one Notion page "alvacy.com · Website & Apps Script" under AJ's HQ.
 - Nov: product pages /trme, /retinol (Tru Face Peptide Retinol Complex) and /lifepak, plus a /products hub; no prices on these pages, recommendations only Nu Skin and Pharmanex split into Wellness and Beauty, to grow daily.
+- 8 Dec: dislikes the old navy "ST" site icon; the AJ signature logo (cream AJ on navy tile) is the icon across all of alvacy.com for now.
 
 ## Log
+- 2026-12-13 — weekly memory sync: new site icon
 - 2026-12-06 — weekly memory sync: Editorial redesign, Notion page, product pages
 - 2026-11-27 — The Scale chosen.
 - 2026-11-20 — Notion page for site and scripts.

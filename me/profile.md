@@ -1,7 +1,7 @@
 ---
 type: topic
 status: active
-updated: 2026-11-29
+updated: 2026-12-13
 summary: Who AJ is: role, business, background, location. Public name AJ, legal name Ivan Jonathan.
 aliases: [AJ, Ivan Jonathan]
 links: ["[[story]]", "[[preferences-for-ai]]", "[[success-together-team]]", "[[faith]]"]
@@ -28,8 +28,9 @@ Official Nu Skin distributor (Diamond Leader) running the Success Together team 
 - WhatsApp contact for clients: +62 817 0241 185.
 - Birthday: 24 November 1985.
 - Family: wife Cynthia and three children (Jayden, Alexander, Jasmine); details are in the private vault.
-- Family cat is called "si Caty".
+- "si Caty" is not a real cat (details in the private vault).
 - Multi-career and music details: [[music-catalog]], [[songwriting]].
 
 ## Log
+- 2026-12-13 — weekly memory sync: corrected: "si Caty" is not a real cat (was "Family cat")
 - 2026-11-27 — Profile last updated in memory.

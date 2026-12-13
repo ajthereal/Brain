@@ -1,7 +1,7 @@
 ---
 type: playbook
 status: active
-updated: 2026-11-29
+updated: 2026-12-13
 summary: Standing rules for how any AI should work with AJ (naming, language, builds, voice, usage, cost).
 aliases: [AI rules, preferences]
 links: ["[[profile]]", "[[ai-usage-protocol]]", "[[voice-and-editorial-principles]]", "[[quiz-leads]]"]
@@ -36,14 +36,18 @@ Read before doing any work for AJ. Latest rules include: Duet only when necessar
 ## Video and content
 - Reel logo end card: "AJ" logo, then @ajjonathanong below, then "your fat loss coach".
 - B-roll: source images yourself rather than asking him; cheapest first (Drive library, Unsplash, invideo), Canva AI only as a last resort (quota nearly used).
-- When he is a cut-out over B-roll, place him bottom-right, never bottom-centre.
+- When he is a cut-out over B-roll, place him bottom-right (bottom-centre only if beautifully designed, see below).
 
 ## Usage and cost
 - Code changes (e.g. HQ) always done by a Sonnet agent; Claude plans and checks everything. Main Claude may stay on Opus; delegate agents and heavy work to Sonnet. See [[ai-usage-protocol]].
-- Scheduled prompts/routines are centralized in Claude Duet, not Claude app scheduled tasks. But Duet is expensive: do not use it unless really necessary; prefer scripts, HQ, normal chat (Nov 2026).
+- Routines run as Claude scheduled tasks or free scripts. Duet is expensive: do not use it unless really necessary; prefer scripts, HQ, normal chat (Nov 2026).
 - Keep Duet's main chat lean: routines and briefs on a topic live in their own Duet channel.
 - Calendar: block 2 hours for each meeting.
+- WhatsApp replies to leads in his voice: open with empathy plus his own "dulu aku juga pernah" story; spell out "yang"/"gak" but keep spoken forms (uda, kalo, trus, naek, pdahal); key concepts in quotes ("Mode Hemat"); flowing connectors (Nah, trus / Dan lebih jeleknya lagi / Makanya / jujur / malah / justru); explain the why without giving the fix, end on needing help, offer comes in the next message; no emoji or "wkwk" in serious chats.
+- 30 Nov: a cut-out over B-roll may also be centred at the bottom (Kallaway style) if designed beautifully.
+- 29 Nov: all Duet routines paused; routines needing thought run as Claude scheduled tasks on Sonnet, the rest as free scripts.
 
 ## Log
+- 2026-12-13 — weekly memory sync: WhatsApp reply style, cut-out placement, routines
 - 2026-11 — Duet-cost rule and lean main chat rule added.
 - 2026-11-29 — Rules migrated from memory.

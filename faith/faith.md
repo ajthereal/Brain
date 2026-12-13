@@ -1,7 +1,7 @@
 ---
 type: topic
 status: active
-updated: 2026-11-29
+updated: 2026-12-13
 summary: AJ's church community, theological interests and spiritual approach.
 aliases: []
 links: ["[[bible-study]]", "[[worship-pelayanan]]", "[[shalom-protocol-book]]"]
@@ -20,6 +20,8 @@ Life priority order (from previous pastor Juan Mogi): God, Family, Work, Ministr
 - Prefers to be led by spiritual discernment first; wants Claude in a supportive, on-demand role rather than driving creative or spiritual direction.
 - Uses YouVersion and Logos for Bible reading.
 - Book project: [[shalom-protocol-book]].
+- As a Christian he wants no new age or yoga angles in his wellness content and research.
 
 ## Log
+- 2026-12-13 — weekly memory sync: no new age or yoga angles
 - 2026-11-19 — Last updated.

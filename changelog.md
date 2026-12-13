@@ -1,6 +1,7 @@
 # Changelog
 
 
+2026-12-13 — [claude] weekly memory sync: 19 notes updated
 2026-12-13 — [claude] updated st-client-app spec: milestone 2 done, stress test results
 2026-12-06 — [claude] weekly memory sync
 2026-12-06 — [claude] weekly memory sync: 22 notes updated

@@ -1,7 +1,7 @@
 ---
 type: topic
 status: active
-updated: 2026-12-06
+updated: 2026-12-13
 summary: AJ's Success Together leadership, goals, volume rules, monitoring and team habits (incl. ST Team Dashboard name mappings).
 aliases: [ST team, ST26, ST Team Dashboard]
 links: ["[[success-together-system]]", "[[hq]]", "[[lucky-melita]]", "[[jeffrey-nova]]", "[[alvacy-website]]", "[[zoom-room]]", "[[recomp-club]]"]
@@ -44,8 +44,13 @@ Goal: COE1 by 2028. Team growth +10% minimum / +20% stretch per month. Monitorin
 - Dec: chasing his own Cairo (143,105 points, his highest ever) and helping Nova (~54,000 GSV) and Damai Cathy (~70,000 GSV) reach theirs; also growing Jevon Lala's team.
 - 1 Dec alignment with Damai Cathy and Nancy Tampubolon: December goals Nancy TOV 20K and Emerald, Adolf Lelie 10K, Damai Diamond (a 20K and a 10K leg), Michael Sifra BR before the 7th then 10K, Rizky Ribka possibly 10K; rising BA Bonny, Sri, Dimitri. Bisuk Simanjuntak is Nancy's other account. 2 Dec: Matthias & Rully (one entry, under Nova) are next BR / 10K. Full tree is in [[people-tree]].
 - AJ makes the LTS January trailer for Ivanna Lim, launching at BSE I on 19 Dec 2026. Sunny Lim is his COE mentor and wrote "Follow the System" (ST system, 90-day plan, paid book with free workbook). Upline calls (e.g. T. Ivana, 3 Dec) go into a Notion Upline Learnings database, by day/week/month; summaries sometimes in Indonesian bullets.
+- Dec: LTS January trailer now due Sun 13 Dec 2026 (supersedes the BSE I 19 Dec launch); Claude edits, AJ as hands-off as possible once the design is agreed.
+- LTS "Superstars" (stage walk-ons) are usually new builders who sometimes stop, so they are swapped out of promo footage for speakers (EC input).
+- Rayne Ho is the founder of Success Together and a COE5; he speaks at LTS Jan 2027. Angela Liew is his business partner and co-founder of the system; they reached COE5 together.
+- Nu Skin's 2028 trip is to Barcelona; Nu Skin trips are usually 5-6 days.
 
 ## Log
+- 2026-12-13 — weekly memory sync: LTS trailer date, founders, 2028 trip
 - 2026-12-06 — weekly memory sync: Cairo, Dec alignment goals, upline learnings
 - 2026-12-01 — Blue Diamond plan, BR count and December OPP blocks recorded.
 - 2026-11-29 — Upload PDF button chosen for volume updates.
