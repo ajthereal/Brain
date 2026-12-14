@@ -1,7 +1,7 @@
 ---
 type: project
 status: active
-updated: 2026-12-13
+updated: 2026-12-14
 summary: AJ's all-in-one work app: GitHub Pages web app (repo ajthereal/hq) + Google Sheet via Apps Script. Merged from 5 memory notes.
 aliases: [HQ, AJ HQ, Namelist, Lists tab, HQ Today]
 links: ["[[crm]]", "[[people-tree]]", "[[travel-itinerary-app]]", "[[worship-app]]", "[[success-together-team]]", "[[go-pro-philosophy]]", "[[quiz-leads]]"]
@@ -11,7 +11,7 @@ links: ["[[crm]]", "[[people-tree]]", "[[travel-itinerary-app]]", "[[worship-app
 > AJ's all-in-one work app: GitHub Pages web app (repo ajthereal/hq) + Google Sheet via Apps Script. Merged from 5 memory notes.
 
 ## Now
-Live at ajthereal.github.io/hq on iPhone and iPad. Master CRM and monitoring. Latest (29 Nov 2026): add "Upload PDF" button in Monitoring tab for the Team Genealogy PDF. Newest decisions win; superseded items are marked.
+Live at hq.alvacy.com on iPhone and iPad. Leaning from one super app toward small, polished separate apps; first test is [[studio]]. Master CRM and monitoring. Latest (29 Nov 2026): add "Upload PDF" button in Monitoring tab for the Team Genealogy PDF. Newest decisions win; superseded items are marked.
 
 ## Detail
 ## Architecture (current)
@@ -40,6 +40,8 @@ Live at ajthereal.github.io/hq on iPhone and iPad. Master CRM and monitoring. La
 - 22 Nov 2026: WhatsApp buttons pre-fill one of two alternating Indonesian greetings ("Yooohooo~! [nickname] apa kabarnyaa?!?" / "Haaai~!! [nickname] apa kabarnya kamuu??"); supersedes 11 Nov "empty chat" rule. Instagram message option added for IG-only contacts; nickname entered only on iPad/desktop. Team tab renamed "Monitoring" (now means the HQ tab).
 - 29 Nov 2026: "Upload PDF" button in Monitoring tab; Apps Script writes teamdata rows (replaces Duet/Claude daily update).
 - Family Health tab exists (data in private vault).
+- 13 Dec: the Content tab (Notion Pipeline kanban) feels like it failed.
+- 14 Dec: reconsidering HQ as a super app. HQ moved to its own address hq.alvacy.com (GitHub Pages custom domain, CNAME at Namecheap; the old github.io link forwards).
 
 ## Superseded
 - Success Together CRM artifact, old Monitoring dashboard artifact, Trip Board artifact, Tiimo, Cloudflare/Supabase plan, empty-chat WhatsApp rule.
@@ -54,6 +56,7 @@ Live at ajthereal.github.io/hq on iPhone and iPad. Master CRM and monitoring. La
 - When adding or updating people (e.g. from Instagram screenshots), always fill the ig column, especially without a phone number, so Message opens their Instagram DM.
 
 ## Log
+- 2026-12-14 — weekly memory sync: now at hq.alvacy.com (was ajthereal.github.io/hq); smaller separate apps, Studio replaces the Content tab
 - 2026-12-13 — weekly memory sync: Log shortcut button, ig column rule
 - 2026-12-06 — weekly memory sync: HQ decisions 30 Nov–6 Dec (Reconnect, Monitoring, Chat tab, notifications, people memory)
 - 2026-11-29 — Added Upload Genealogy PDF (parsed on device, checked, saves Monitoring + Genealogy), Today journal card (OK/Edit), Brain note to inbox tab, and automations.gs (free scripts replacing Duet routines, Telegram messages). Duet paused; thinking routines now Claude scheduled tasks on Sonnet.
