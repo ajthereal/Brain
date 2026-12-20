@@ -1,7 +1,7 @@
 ---
 type: topic
 status: active
-updated: 2026-12-13
+updated: 2026-12-20
 summary: AJ's Success Together leadership, goals, volume rules, monitoring and team habits (incl. ST Team Dashboard name mappings).
 aliases: [ST team, ST26, ST Team Dashboard]
 links: ["[[success-together-system]]", "[[hq]]", "[[lucky-melita]]", "[[jeffrey-nova]]", "[[alvacy-website]]", "[[zoom-room]]", "[[recomp-club]]"]
@@ -48,8 +48,10 @@ Goal: COE1 by 2028. Team growth +10% minimum / +20% stretch per month. Monitorin
 - LTS "Superstars" (stage walk-ons) are usually new builders who sometimes stop, so they are swapped out of promo footage for speakers (EC input).
 - Rayne Ho is the founder of Success Together and a COE5; he speaks at LTS Jan 2027. Angela Liew is his business partner and co-founder of the system; they reached COE5 together.
 - Nu Skin's 2028 trip is to Barcelona; Nu Skin trips are usually 5-6 days.
+- 18 Dec 2026: his monthly goal is 10,000 GSV (not a number of closes). The GSV month ends on the last day of the month, but he wants a culture of settling points before the 14th. Related: [[crm]].
 
 ## Log
+- 2026-12-20 — weekly memory sync: 10,000 GSV goal, settle before the 14th
 - 2026-12-13 — weekly memory sync: LTS trailer date, founders, 2028 trip
 - 2026-12-06 — weekly memory sync: Cairo, Dec alignment goals, upline learnings
 - 2026-12-01 — Blue Diamond plan, BR count and December OPP blocks recorded.

@@ -1,7 +1,7 @@
 ---
 type: spec
 status: active
-updated: 2026-11-29
+updated: 2026-12-20
 summary: Where AJ's CRM lives (HQ Data people tab / HQ) and its rules; the old Success Together CRM artifact is retired.
 aliases: [Success Together CRM, HQ people tab, Business Operating System, OPP Tracker]
 links: ["[[quiz-leads]]", "[[hq]]", "[[success-together-team]]"]
@@ -22,8 +22,12 @@ HQ is the master CRM. Details of the app are in [[hq]]; lead routing in [[quiz-l
 - OPP Tracker (abandoned fresh-start attempt) and Team Monitoring Sheets (MAXIFS momentum tracking) were earlier Sheets tools; broader Business Operating System sheets (Dashboard, CRM, Weekly Scoreboard, Customer Tracker, Content Planner) and an Excel productivity workbook also existed. Current stack: Claude for thinking, Google Sheets as control center, Apps Script as integration layer.
 - PT expenses: Telegram bot (Apps Script) retired Oct 2026; receipts now go to Claude, filed in Drive PT_Receipts with a PT accounting sheet (details in the private vault when needed).
 - Wants a business dashboard of current coaching clients, leads funnel and closings.
+- 18 Dec 2026: wants "the BEST CRM app" as a standalone app still connected to HQ People ("People is my relationship manager for everyone"). Asked for CRM research first, then said "just build it" with no mockup redraw; repo ajthereal/crm, served at /crm; work lives in a Duet channel.
+- Funnel shows this month's results, not all past closes; past customers go in a maintenance view to spot potential VIP repeat-order customers. Monthly goal is 10,000 GSV, not a number of closes.
+- Any Apps Script change for this work (including the HQ Funnel widget fix) must arrive in one paste together with the finished CRM app, never midway.
 
 ## Log
+- 2026-12-20 — weekly memory sync: standalone CRM app (/crm) decisions
 - 2026-11-07 — Merged crm-and-quiz-leads and crm-quiz-leads.
 - 2026-11-02 — Success Together CRM retired.
 - 2026-11-01 — business-operating-system folded in.

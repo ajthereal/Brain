@@ -1,7 +1,7 @@
 ---
 type: project
 status: active
-updated: 2026-12-14
+updated: 2026-12-20
 summary: AJ's all-in-one work app: GitHub Pages web app (repo ajthereal/hq) + Google Sheet via Apps Script. Merged from 5 memory notes.
 aliases: [HQ, AJ HQ, Namelist, Lists tab, HQ Today]
 links: ["[[crm]]", "[[people-tree]]", "[[travel-itinerary-app]]", "[[worship-app]]", "[[success-together-team]]", "[[go-pro-philosophy]]", "[[quiz-leads]]"]
@@ -54,8 +54,12 @@ Live at hq.alvacy.com on iPhone and iPad. Leaning from one super app toward smal
 - 6 Dec: pushes arriving in a burst were bad. Only new quiz/Threads leads (live), meeting briefs, failures and "Genealogy PDF is old" buzz; everything else goes quietly into a new Chat tab (notification history) that replaces Telegram for outbound messages. Also wants a Leads tab in HQ to work his own quiz leads, built on HQ people rows (see [[quiz-leads]]).
 - 9 Dec: HQ People gets a shortcut button that opens the Log Claude project (chosen over a built-in chat on the paid API). Log instructions stay short; Claude asks once for a missing key detail. He also journals there and expects people, to-dos and journal entries to be filed without explaining.
 - When adding or updating people (e.g. from Instagram screenshots), always fill the ig column, especially without a phone number, so Message opens their Instagram DM.
+- 14 Dec: asked to remove HQ's Library and Content tabs now that the standalone Library ([[library]]) and [[studio]] apps work, so HQ carries less.
+- 17 Dec: wants HQ fixed as a proper CRM that feeds his Claude iPhone widget: a daily counter of new people met and how many moved through the funnel, a status per person including rejected. Plan approved and pushed: date added per person, append-only stagelog tab, "Said no" = Not Now with a reason, separate widget key.
+- 18 Dec: HQ People is his relationship manager for everyone; a standalone CRM app connected to People is planned, see [[crm]].
 
 ## Log
+- 2026-12-20 — weekly memory sync: Library/Content tabs to be removed, CRM funnel plan
 - 2026-12-14 — weekly memory sync: now at hq.alvacy.com (was ajthereal.github.io/hq); smaller separate apps, Studio replaces the Content tab
 - 2026-12-13 — weekly memory sync: Log shortcut button, ig column rule
 - 2026-12-06 — weekly memory sync: HQ decisions 30 Nov–6 Dec (Reconnect, Monitoring, Chat tab, notifications, people memory)

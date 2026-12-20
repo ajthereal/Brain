@@ -1,7 +1,7 @@
 ---
 type: project
 status: active
-updated: 2026-11-29
+updated: 2026-12-20
 summary: AJ's Instagram Reels fat-loss authority content: positioning, edit style, story format and series.
 aliases: [Reels, reels content]
 links: ["[[content-overview]]", "[[video-editing-skills]]", "[[teleprompter]]", "[[reel-review]]", "[[youtube-channel]]", "[[threads]]"]
@@ -24,7 +24,9 @@ Default: story style (like @gracegumala), one skill reels-story-editor. Series "
 - Notion is his content masterplan for Reels and YouTube (all scripts).
 - Instagram highlights (33, mixed covers): add a new first "Start here/My journey" highlight, trips last.
 - Branding on reels: #transformwithST first; end card rules in [[preferences-for-ai]].
+- Dec 2026: recent reel scripts weren't working, hooks too weak and topics rehashed; wants scripts that hook hard on fresh topics people really want to know, defensible but maybe controversial.
 
 ## Log
+- 2026-12-20 — weekly memory sync: hooks and fresh topics
 - 2026-11-28 — Last updated.
 - 2026-11 — Diet Detective series; story style default.
