@@ -1,7 +1,7 @@
 ---
 type: project
 status: active
-updated: 2026-12-23
+updated: 2026-12-24
 summary: Family money app (repo Hanaro). v4 live since 23 Dec 2026: it sorts bank emails itself and only asks the odd question.
 aliases: [budget app, Hanaro, YNAB clone]
 links: ["[[hq]]"]
@@ -13,7 +13,9 @@ links: ["[[hq]]"]
 ## Now
 23 Dec 2026: v4 is on main (spec in the repo: `plans/v4.md`). Three places (Home, Month, Money) plus Add replace the five tabs. Hanaro sorts from past answers and place words, asks about the last 7 days only, and AJ or Cynthia can pass a question to each other.
 Decided 23 Dec: the six-step budget (15 Nov) is hidden, its code kept; one optional monthly number ("our line") replaces it. Fresh start 1 Jan 2027: nothing older is asked.
-Waiting on AJ: paste and deploy the new Apps Script (see [[setup-checklist]]), first check-in, then decide on YNAB before its 6 Jan 2027 renewal.
+24 Dec 2026: 4.1 is on main. The question about an unread bank email now names the payment and shows the email in the app, and a BCA transfer to your own card number at another bank is saved as a card payment (own name, card prefix and check digit must all fit; other 15 or 16 digit numbers are BRI or BTN accounts and stay transfers).
+
+Waiting on AJ: paste and deploy Apps Script 4.1 (see [[setup-checklist]]), first check-in, then decide on YNAB before its 6 Jan 2027 renewal.
 
 ## Detail
 Financial specifics (balances, loans, household needs) live in the private vault note personal-finance (private vault).
@@ -32,6 +34,7 @@ Financial specifics (balances, loans, household needs) live in the private vault
 - 10 Dec: back end merged into one Apps Script project with one pasted file (replaces "Hanaro API" and "Hanaro Gmail Capture"), no redundant code.
 
 ## Log
+- 2026-12-24 — 4.1: unread emails shown in the app, card payments from BCA recognised. "Tutup poin" (closing his own points) charges are NuSkin PSV, not client orders.
 - 2026-12-23 — v4 redesign built and put on main; budget ladder hidden; fresh start 1 Jan.
 - 2026-12-13 — weekly memory sync: active again, push alerts, card labels, single Apps Script (supersedes 1 Dec "parked")
 - 2026-12-06 — weekly memory sync: Hanaro parked
