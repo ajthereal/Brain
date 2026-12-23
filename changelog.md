@@ -1,5 +1,6 @@
 # Changelog
 
+2026-12-23 — [claude] updated hanaro and setup-checklist: v4 built and on main, script to paste
 2026-12-20 — [claude] weekly memory sync
 2026-12-20 — [claude] weekly memory sync: 10 notes updated
 2026-12-14 — [claude] weekly memory sync

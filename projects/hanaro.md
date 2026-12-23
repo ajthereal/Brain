@@ -1,8 +1,8 @@
 ---
 type: project
 status: active
-updated: 2026-12-13
-summary: Family money app (repo Hanaro): expense, bank balance and credit-card tracking, replacing YNAB. Design and product decisions only.
+updated: 2026-12-23
+summary: Family money app (repo Hanaro). v4 live since 23 Dec 2026: it sorts bank emails itself and only asks the odd question.
 aliases: [budget app, Hanaro, YNAB clone]
 links: ["[[hq]]"]
 ---
@@ -11,7 +11,9 @@ links: ["[[hq]]"]
 > Family money app (repo Hanaro): expense, bank balance and credit-card tracking, replacing YNAB. Design and product decisions only.
 
 ## Now
-10 Dec 2026: actively being worked on again (push alerts, per-card labels, one Apps Script project). Scope is the 14 Nov direction: expenses, bank balances, card usage and limits. Aim to cancel YNAB before its 6 Jan 2027 renewal. Money specifics are in the private vault.
+23 Dec 2026: v4 is on main (spec in the repo: `plans/v4.md`). Three places (Home, Month, Money) plus Add replace the five tabs. Hanaro sorts from past answers and place words, asks about the last 7 days only, and AJ or Cynthia can pass a question to each other.
+Decided 23 Dec: the six-step budget (15 Nov) is hidden, its code kept; one optional monthly number ("our line") replaces it. Fresh start 1 Jan 2027: nothing older is asked.
+Waiting on AJ: paste and deploy the new Apps Script (see [[setup-checklist]]), first check-in, then decide on YNAB before its 6 Jan 2027 renewal.
 
 ## Detail
 Financial specifics (balances, loans, household needs) live in the private vault note personal-finance (private vault).
@@ -26,9 +28,11 @@ Financial specifics (balances, loans, household needs) live in the private vault
 - 1 Dec: AJ isn't using Hanaro (most expenses arrive automatically from bank emails) and says the real issue is not the app; Hanaro is parked for now.
 - 7 Dec: new-charge alerts move from Telegram to push notifications that open Hanaro straight to entering that transaction, plus a notification history in Hanaro; pushes go to AJ's phone only.
 - 10 Dec: actively working on Hanaro again; every transaction and push is auto-labelled with whose card it was (AJ or wife).
+- 23 Dec audit: nobody typed entries since 29 Nov and Cynthia had never used the app, so v4 is built around bank emails, not typing. Old bank figures (over 14 days) are never shown as current.
 - 10 Dec: back end merged into one Apps Script project with one pasted file (replaces "Hanaro API" and "Hanaro Gmail Capture"), no redundant code.
 
 ## Log
+- 2026-12-23 — v4 redesign built and put on main; budget ladder hidden; fresh start 1 Jan.
 - 2026-12-13 — weekly memory sync: active again, push alerts, card labels, single Apps Script (supersedes 1 Dec "parked")
 - 2026-12-06 — weekly memory sync: Hanaro parked
 - 2026-11-15 — Budget structure decisions.
