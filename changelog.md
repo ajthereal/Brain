@@ -1,5 +1,6 @@
 # Changelog
 
+2026-12-24 — [claude] updated st-client-app-spec: audit, live fixes, redesign mockup waiting for approval
 2026-12-24 — Hanaro 4.1: notes and paste step
 2026-12-24 — [claude] updated hanaro and setup-checklist: 4.1 live, new script to paste
 2026-12-23 — [claude] updated hanaro: v4 live, script to paste

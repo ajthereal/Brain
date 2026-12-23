@@ -1,7 +1,7 @@
 ---
 type: spec
 status: active
-updated: 2026-12-13
+updated: 2026-12-24
 summary: Product spec for the #transformwithST client-coach app (live at alvacy.com/app, Milestones 1 and 2 done), replacing Nu Skin's ageLOC® TRME® SEA app.
 aliases: [Transform app, TRME client app, ST client app, coach app, alvacy.com/app]
 links: [alvacy-website, hq, quiz-leads, success-together-team, product-knowledge, future-ideas]
@@ -13,6 +13,8 @@ links: [alvacy-website, hq, quiz-leads, success-together-team, product-knowledge
 > Free tier only: no Supabase Pro (US$25/mo). All UI text in English. Product name always "ageLOC® TRME®".
 
 ## Now
+- 24 Dec 2026: full audit done. Bug and security fixes are live. A redesign mockup (same Direction B look, new flows) waits for AJ's yes: https://claude.ai/artifact/1kEXKRzk2svZpgUdzukZKH . Do not build it before he approves.
+- AJ's new idea (24 Dec): each coach can also track their own food and health in the app. Proposed as a "Me" tab that replaces the Review tab, private by default, with an optional "share with my team leader" switch (meals and numbers only, never body photos). Needs a database rule change, because the team leader can read every record in the team today.
 - M1 live: email+password login, clients, reviews, posts (weigh-ins and food diary), comments and reactions, daily checklist, photos, helpers, push subscriptions. Home-screen name "Transform", serif "t." icon, header shows #transformwithST in small serif.
 - UI direction is fixed ("Direction B", Town-app inspired). Only polish from here, no redesign.
 - Next: M2 (below). HQ push notifications will also go through a small function in this same Supabase project.
@@ -124,6 +126,7 @@ Sharia photos are a second set the client shoots (AJ, 3 Dec 2026), so they are s
 7. Should the leaderboard in M3 show real names or only first names and initials?
 
 ## Log
+- 2026-12-24 — Audit (Claude Opus, two fresh-eyes Sonnet reviewers). Fixed and live: account-link columns on clients locked to the server, coaches no longer read other coaches' client names, password rule is 8 characters on every screen, weigh-in saves from one screen, unanswered meals stay in Needs you for 14 days (was 3), missing kickstart shows in Needs you, lists page past 1000 rows. SQL kept in app/sql/2026-12-24-lock-client-account-link.sql. Still open, planned for the redesign: coaches cannot see daily ticks, no delete or edit for meals and numbers, no range check (720 kg saves), planned reviews cannot be moved, no forgot-password help, clients who never joined are not flagged, Reply opens the client page instead of the meal, "Ibu" is taken as the first name, 7 Omron photos must be added one by one, app updates can wait until the app is fully closed.
 - 2026-12-13 — weekly memory sync: daily reminders wish and Duet handover
 - 2026-12-13 — M2 finished: challenge pack Copy buttons (order is a guess until AJ sends the form fields), Submitted tick, Modest photo ZIP, review-due and missed-days push at 08:00 (remind slot daily), reminder texts without emoji, account function source in repo. Photos shrunk (meals 640 px q0.6, body 1080 px q0.7, Omron 960 px q0.7). Stress test (20 coaches, 150 clients, 90 days, test data deleted): database 12 to 53 MB, fine; leader feed queries 0.7 to 1.4 s each because read policies check each row; photo storage about 28 MB per client after shrinking, so the free 1 GB holds about 35 clients at a time. Fast read policies and foreign-key indexes need AJ's yes (Claude Opus).
 - 2026-12-03 — AJ answered: Sharia = second photo set; challenge submitted via Nu Skin's web Google Form. Storage math and M2 pack updated (Claude Opus).
