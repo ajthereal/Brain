@@ -11,7 +11,7 @@ links: ["[[hq]]", "[[studio]]"]
 > Library, AJ's standalone reading and listening app (repo ajthereal/Library), "Spines" redesign live 24 Dec 2026.
 
 ## Now
-Live as version 6: books shown as spines, Now / Shelves / Listen tabs, a player, an iPad bookcase. Uses HQ's Daylight look (flat colours, Hanken Grotesk); the orange ribbon always means "your place". Next: AJ checks the lock screen and CarPlay on his iPhone.
+Live as version 7 (icon: two books forming an L): books shown as spines, Now / Shelves / Listen tabs, a player, an iPad bookcase. Uses HQ's Daylight look (flat colours, Hanken Grotesk); the orange ribbon always means "your place". Next: AJ checks the lock screen and CarPlay on his iPhone.
 
 ## Detail
 - 14 Dec 2026: chosen as the next piece split out of [[hq]] after [[studio]], ahead of Monitoring; AJ created the repo (capital L) and had Duet build it.

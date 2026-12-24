@@ -1,5 +1,6 @@
 # Changelog
 
+2026-12-24 — [claude] updated library: new icon
 2026-12-24 — [claude] updated library: Spines redesign live
 2026-12-24 — [claude] st-client-app-spec: version 3 live
 2026-12-24 — [claude] updated st-client-app-spec: version 3 is live
