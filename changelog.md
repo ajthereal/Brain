@@ -1,5 +1,6 @@
 # Changelog
 
+2026-12-24 — hq: attendance by team and filter
 2026-12-24 — [claude] updated st-client-app-spec: redesign built, go-live steps
 2026-12-24 — [claude] updated st-client-app-spec: redesign built on a branch, go-live steps
 2026-12-24 — hq: RCP attendance page
