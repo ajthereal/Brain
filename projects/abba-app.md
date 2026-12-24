@@ -12,7 +12,7 @@ links: ["[[faith]]"]
 
 ## Now
 "Stones" redesign live on main since 24 Dec 2026 (chosen over "Sky"; replaces the quiet journal look). Three views: Talk, Praying, Remember. Talk must look like a chat (AJ's rule): his entries in bubbles on the right, verses on the left. Every answered prayer and win becomes a stone on a pile, after Samuel's Eben-Haezer (1 Samuel 7:12).
-Waiting on AJ: paste the new Apps Script once (see [[setup-checklist]]). The app works without it, but exact verses, edit, delete and the device list need it.
+New Apps Script pasted and verified 24 Dec 2026. Verse choice draws from the whole Bible, by fit rather than fame.
 
 ## Detail
 - A simple app to "curhat" with God: unload burdens and keep a diary to look back on; chat-app look, mostly white and calming; sections for prayer list, answered prayers, big and small wins (wins and answered prayers mostly auto-detected).
