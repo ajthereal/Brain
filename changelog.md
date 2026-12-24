@@ -1,5 +1,7 @@
 # Changelog
 
+2026-12-24 — [claude] updated st-client-app-spec: version 3 is live
+
 2026-12-24 — [claude] st-client-app-spec: version 3 not live yet
 2026-12-24 — [claude] updated st-client-app-spec: version 3
 2026-12-24 — [claude] updated st-client-app-spec: version 3 built, not live yet: lifestyle product switches
