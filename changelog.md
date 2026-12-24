@@ -1,5 +1,6 @@
 # Changelog
 
+2026-12-24 — [claude] updated jfam and setup-checklist: v19 redesign live, script to paste
 2026-12-24 — [claude] updated abba-app: Talk is a chat, his messages on the right
 2026-12-24 — [claude] updated abba-app and setup-checklist: Stones redesign live, script to paste
 2026-12-24 — [claude] updated hq and stock-tracking: Daylight look, Stock and Health apps live

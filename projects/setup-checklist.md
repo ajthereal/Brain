@@ -18,9 +18,11 @@ links: ["[[hq]]"]
 - 24 Dec, Abba: paste "Abba Apps Script.txt" (sent in chat; same as apps-script/Code.gs in repo abba) over Code.gs of the Abba project, then Deploy, Manage deployments, Edit, New version, Deploy. Verify: Abba shows "Corrected N verses to the exact Bible text", and verse rows in the Abba Data sheet have `checked` in the last column.
 - 10 Dec, Hanaro: merged Apps Script deployed and capture sync running; still verify the first card charge shows as a "charge" row in Sheet tab Notifs and the 21:00 evening row appears.
 - 8 Dec, AJHQ: add new file "jfam" (jfam.txt) and the jfappend line in doPost below the syncbooks line, then New version deploy (verify: JFam no longer shows "Old save method").
+- 24 Dec, AJHQ: replace the file "jfam" with the new jfam.gs and add its two lines (doGet, doPost), then New version deploy (verify: JFam > Family no longer says "This phone still uses the HQ code"). The 8 Dec jfam item above looks done: the Sheet has had only appended JFam rows since 8 Dec.
 - 5 Dec note still open for the notify quiet-hours line.
 
 ## Log
+- 2026-12-24 — [claude] JFam own-key paste added.
 - 2026-12-24 — Abba script paste added.
 - 2026-12-24 — Hanaro 4.0 pasted by AJ; replaced by the 4.1 paste.
 - 2026-12-23 — Hanaro v4 paste added.
