@@ -1,5 +1,6 @@
 # Changelog
 
+2026-12-24 — [claude] updated st-client-app-spec: redesign built on a branch, go-live steps
 2026-12-24 — hq: RCP attendance page
 2026-12-24 — [claude] updated hq: RCP attendance page live
 2026-12-24 — [claude] updated abba-app and setup-checklist: script pasted and verified
