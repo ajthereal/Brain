@@ -44,6 +44,7 @@ Live at hq.alvacy.com on iPhone and iPad. Leaning from one super app toward smal
 - Family Health tab exists (data in private vault).
 - 13 Dec: the Content tab (Notion Pipeline kanban) feels like it failed.
 - 24 Dec: approved Daylight and building it, Stock and Health as separate apps, and checkup reminders for the whole family. One personal goal everywhere (largest pdl target of the month, else 10,000). People who never replied come back after 14 days, five at a time. Merged people are left out of counts and search.
+- 24 Dec: RCP attendance is a page with the whole team that he ticks one by one, with a message button per person, not a short list picked by HQ ("more caring"). Sheet tabs classpeople and classlog; old lists in teamdata (mtg rows) still count.
 - 14 Dec: reconsidering HQ as a super app. HQ moved to its own address hq.alvacy.com (GitHub Pages custom domain, CNAME at Namecheap; the old github.io link forwards).
 
 ## Superseded

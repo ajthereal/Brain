@@ -1,5 +1,6 @@
 # Changelog
 
+2026-12-24 — [claude] updated hq: RCP attendance page live
 2026-12-24 — [claude] updated abba-app and setup-checklist: script pasted and verified
 2026-12-24 — [claude] updated jfam: v19 redesign live, script to paste
 2026-12-24 — [claude] updated jfam and setup-checklist: v19 redesign live, script to paste
