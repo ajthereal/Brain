@@ -13,8 +13,9 @@ links: [alvacy-website, hq, quiz-leads, success-together-team, product-knowledge
 > Free tier only: no Supabase Pro (US$25/mo). All UI text in English. Product name always "ageLOC® TRME®".
 
 ## Now
-- 24 Dec 2026: AJ approved the redesign ("Build"). It is built and tested on branch `redesign` of ajthereal/alvacy, NOT live yet. Waiting for one thing: AJ must confirm the database change in Supabase.
-- To go live, in this order: (1) apply app/sql/2026-12-24-coach-tracking-and-privacy.sql as migration coach_tracking_and_privacy, test per role; (2) deploy functions account, remind, notify, ai from the branch; (3) python3 scripts/app_release.py, commit, merge to main, push; (4) set AJ's profile photo to /images/coach-aj-face.jpg; (5) check alvacy.com/app.
+- 24 Dec 2026: the redesign AJ approved ("Build", then "Go") is LIVE at alvacy.com/app as version 2 (main 905cdd2). Database migration coach_tracking_and_privacy applied; functions account, remind, notify, ai deployed from app/functions; AJ's face is set as his profile photo. Checked after launch: every live file matches the tested build, all four reminders scheduled, customer data untouched.
+- Releasing a new version: python3 scripts/app_release.py (stamps ?v=N and version.json), commit, push main. Open apps update themselves once nothing is unsaved. An app installed before version 2 may need to be closed fully and opened again once.
+- Not tested on a real iPhone yet: camera, a real 7-photo Omron reading, notifications, face photo upload, a new customer and a new coach signing up on version 2. AJ should do one real run before inviting the team.
 - Each coach gets a "Me" tab for their own food and numbers: private, optional sharing of meals and numbers (never body photos) with the team leader. Teams for other leaders are separate and see nothing of each other.
 - M1 live: email+password login, clients, reviews, posts (weigh-ins and food diary), comments and reactions, daily checklist, photos, helpers, push subscriptions. Home-screen name "Transform", serif "t." icon, header shows #transformwithST in small serif.
 - UI direction is fixed ("Direction B", Town-app inspired). Only polish from here, no redesign.
@@ -127,6 +128,7 @@ Sharia photos are a second set the client shoots (AJ, 3 Dec 2026), so they are s
 7. Should the leaderboard in M3 show real names or only first names and initials?
 
 ## Log
+- 2026-12-24 — Redesign live as version 2 (Claude Opus): database, four server functions, app files, all checked on the live site.
 - 2026-12-24 — Redesign built (three Sonnet builders, two fresh-eyes reviews), on branch redesign, waiting for the database step.
 - 2026-12-24 — Audit (Claude Opus, two fresh-eyes Sonnet reviewers). Fixed and live: account-link columns on clients locked to the server, coaches no longer read other coaches' client names, password rule is 8 characters on every screen, weigh-in saves from one screen, unanswered meals stay in Needs you for 14 days (was 3), missing kickstart shows in Needs you, lists page past 1000 rows. SQL kept in app/sql/2026-12-24-lock-client-account-link.sql. Still open, planned for the redesign: coaches cannot see daily ticks, no delete or edit for meals and numbers, no range check (720 kg saves), planned reviews cannot be moved, no forgot-password help, clients who never joined are not flagged, Reply opens the client page instead of the meal, "Ibu" is taken as the first name, 7 Omron photos must be added one by one, app updates can wait until the app is fully closed.
 - 2026-12-13 — weekly memory sync: daily reminders wish and Duet handover
