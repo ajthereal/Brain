@@ -1,5 +1,6 @@
 # Changelog
 
+2026-12-24 — [claude] updated st-client-app-spec: version 3
 2026-12-24 — [claude] updated st-client-app-spec: version 3, lifestyle product switches
 2026-12-24 — hq: who the last attendance names are under
 2026-12-24 — hq: couples ticked one by one in attendance
