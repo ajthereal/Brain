@@ -1,7 +1,7 @@
 ---
 type: playbook
 status: active
-updated: 2026-12-06
+updated: 2026-12-24
 summary: How AJ tracks Nu Skin products he picks up for customers and hands over, by photo.
 aliases: [stok, barang in-out]
 links: ["[[singapore-po]]", "[[crm]]"]
@@ -11,6 +11,8 @@ links: ["[[singapore-po]]", "[[crm]]"]
 > How AJ tracks Nu Skin products he picks up for customers and hands over, by photo.
 
 ## Now
+24 Dec 2026: Stock is its own app at hq.alvacy.com/stock/ (Waiting, Rack, History, camera button), same stock sheet. ReSet belongs to Supplements, not TRME (Products tab changed).
+
 Send photos: pickup = in, handover photo = proof of delivery; Claude keeps the in/out record.
 
 ## Detail
@@ -23,6 +25,7 @@ Send photos: pickup = in, handover photo = proof of delivery; Claude keeps the i
 - 29 Nov: stock opname at the home warehouse logs Location "Home warehouse", not new pickups.
 
 ## Log
+- 2026-12-24 — Stock app live; ReSet moved to Supplements.
 - 2026-12-06 — weekly memory sync: stock redesign
 - 2026-11-29 — Weekly memory sync: one stock record, HQ Stock tab or Sonnet chat, Duet channel retired, home warehouse opname.
 - 2026-11-27 — Last updated.
