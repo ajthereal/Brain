@@ -1,5 +1,6 @@
 # Changelog
 
+2026-12-24 — [claude] updated abba-app and setup-checklist: Stones redesign live, script to paste
 2026-12-24 — [claude] updated hq and stock-tracking: Daylight look, Stock and Health apps live
 2026-12-24 — [claude] updated st-client-app-spec: audit, live fixes, redesign mockup
 2026-12-24 — [claude] updated st-client-app-spec: audit, live fixes, redesign mockup waiting for approval
