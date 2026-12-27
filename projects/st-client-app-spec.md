@@ -1,7 +1,7 @@
 ---
 type: spec
 status: active
-updated: 2026-12-26
+updated: 2026-12-27
 summary: Product spec for the #transformwithST client-coach app (live at alvacy.com/app, Milestones 1 and 2 done), replacing Nu Skin's ageLOC® TRME® SEA app.
 aliases: [Transform app, TRME client app, ST client app, coach app, alvacy.com/app]
 links: [alvacy-website, hq, quiz-leads, success-together-team, product-knowledge, future-ideas]
@@ -13,6 +13,8 @@ links: [alvacy-website, hq, quiz-leads, success-together-team, product-knowledge
 > Free tier only: no Supabase Pro (US$25/mo). All UI text in English. Product name always "ageLOC® TRME®".
 
 ## Now
+- 27 Dec 2026, version 5 LIVE (main fd52689): fast opening. The last screen shows at once from a copy on the phone (js/saved.js, IndexedDB, 7 days, wiped on sign out), then refreshes; photos load after. Saved data is only for read screens (SAVED in app.js), never for forms. App files, fonts and supabase-js (app/vendor) are kept on the phone by sw.js. Simulated coach opening 4.2 s to 0.4 s; not yet confirmed on a real iPhone.
+- Since version 5 phones keep files by ?v=N: ANY change under app/ must go out with scripts/app_release.py or phones will not get it. A new js file needs a modulepreload link in index.html (the script stops if it is missing).
 - 26 Dec 2026, version 4 LIVE (main 30a63d9): in the Me tab a coach can record a full check of their own, all optional: 7 Omron numbers (typed or read from 7 photos), 7 tape measures, 4 body photos, plus Prysm. Routes /me/check, /me/check/<id>, /me/compare; the flow is shared with client reviews (js/review.js, dr.own). Entries on the same day merge into one reading. Body photos stay private even when numbers are shared. No database change. Tested on mock data only; a real Omron reading and photo save on a coach's own record still need one try on a phone.
 - 24 Dec 2026, version 3 LIVE (main 9c55920, function remind deployed): lifestyle plan has one switch per product (LifePak, RESET, Y-Span, R2, Marine Omega, TrimShake for dinner), for the coach's own Me tab and for each customer in Setup. Plan flags life_* in clients.plan. LifePak and Y-Span are twice a day (label and 90-day book). A customer can be on lifestyle from day one (Add client) or be switched any time (Setup, Plan). TrimShake reminder at 17:00 also for lifestyle people with it on.
 - 24 Dec 2026: the redesign AJ approved ("Build", then "Go") is LIVE at alvacy.com/app as version 2 (main 905cdd2). Database migration coach_tracking_and_privacy applied; functions account, remind, notify, ai deployed from app/functions; AJ's face is set as his profile photo. Checked after launch: every live file matches the tested build, all four reminders scheduled, customer data untouched.
