@@ -1,5 +1,6 @@
 # Changelog
 
+2026-12-27 — [claude] weekly memory sync
 2026-12-27 — [claude] weekly memory sync: 20 notes updated
 2026-12-27 — [claude] updated st-client-app-spec: version 5 live, fast opening
 2026-12-26 — [claude] updated st-client-app-spec: version 4 live, full self check for coaches
