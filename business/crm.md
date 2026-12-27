@@ -1,7 +1,7 @@
 ---
 type: spec
 status: active
-updated: 2026-12-20
+updated: 2026-12-27
 summary: Where AJ's CRM lives (HQ Data people tab / HQ) and its rules; the old Success Together CRM artifact is retired.
 aliases: [Success Together CRM, HQ people tab, Business Operating System, OPP Tracker]
 links: ["[[quiz-leads]]", "[[hq]]", "[[success-together-team]]"]
@@ -25,8 +25,13 @@ HQ is the master CRM. Details of the app are in [[hq]]; lead routing in [[quiz-l
 - 18 Dec 2026: wants "the BEST CRM app" as a standalone app still connected to HQ People ("People is my relationship manager for everyone"). Asked for CRM research first, then said "just build it" with no mockup redraw; repo ajthereal/crm, served at /crm; work lives in a Duet channel.
 - Funnel shows this month's results, not all past closes; past customers go in a maintenance view to spot potential VIP repeat-order customers. Monthly goal is 10,000 GSV, not a number of closes.
 - Any Apps Script change for this work (including the HQ Funnel widget fix) must arrive in one paste together with the finished CRM app, never midway.
+- 22 Dec 2026: the standalone CRM app is named "Closer" (repo ajthereal/crm), with an icon whose big front circle is orange.
+- 22 Dec 2026: people who say no or aren't a fit go back into the pool and are contacted again only after a set time (1, 2 or 3 months); old Not Now people come back spread over Jan to Mar 2027. The Funnel iPhone widget connects to Closer.
+- 22 Dec 2026: asked for an agency-style redesign proposal; may like the "Distance" concept (one person at a time, others further back) but feels the design needs reworking.
+- 22 Dec 2026: the CRM day has two phases: doing (he contacts everyone, the app records who) and reflection (Claude asks him one by one about the people he contacted, ideally by voice like Duet's voice mode) so information isn't lost when he forgets to update.
 
 ## Log
+- 2026-12-27 — Closer name, pool-return rule, two-phase day
 - 2026-12-20 — weekly memory sync: standalone CRM app (/crm) decisions
 - 2026-11-07 — Merged crm-and-quiz-leads and crm-quiz-leads.
 - 2026-11-02 — Success Together CRM retired.

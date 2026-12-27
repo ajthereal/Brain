@@ -1,7 +1,7 @@
 ---
 type: project
 status: active
-updated: 2026-12-24
+updated: 2026-12-27
 summary: AJ's work app (repo ajthereal/hq, Google Sheet via Apps Script). New Daylight look live as an option since 24 Dec 2026; Stock and Health are their own apps in the same repo.
 aliases: [HQ, AJ HQ, Namelist, Lists tab, HQ Today]
 links: ["[[crm]]", "[[people-tree]]", "[[travel-itinerary-app]]", "[[worship-app]]", "[[success-together-team]]", "[[go-pro-philosophy]]", "[[quiz-leads]]"]
@@ -61,8 +61,14 @@ Live at hq.alvacy.com on iPhone and iPad. Leaning from one super app toward smal
 - 14 Dec: asked to remove HQ's Library and Content tabs now that the standalone Library ([[library]]) and [[studio]] apps work, so HQ carries less.
 - 17 Dec: wants HQ fixed as a proper CRM that feeds his Claude iPhone widget: a daily counter of new people met and how many moved through the funnel, a status per person including rejected. Plan approved and pushed: date added per person, append-only stagelog tab, "Said no" = Not Now with a reason, separate widget key.
 - 18 Dec: HQ People is his relationship manager for everyone; a standalone CRM app connected to People is planned, see [[crm]].
+- 26 Dec 2026: doesn't use HQ's journal feature (nightly journal draft on Close the day); scrapped.
+- 27 Dec 2026: wants the daily Nu Skin V&G volume pull done by a script that just runs (he authenticates), not Claude clicking around. Plan: Python on GitHub Actions in private repo ajthereal/nuskin-pull, login kept as secrets he enters himself. Also pulls the GPS score card, member ARO/title changes, building block progress and syncs his V&G Group (customers and purchase accounts). He pasted the vg-sync Apps Script himself; runs every 2 hours 8 AM to midnight WIB, one HQ push per run only when volumes changed.
+- 27 Dec 2026: HQ People is the central people database shared by HQ, [[crm]] (Closer) and the Transform app. Fix in place, not a rebuild: link each person's official V&G Group name to the People name, clean double entries, customer sync adds phone, address and birthday for VIP customers. Same-phone matches wait for his tap the first time; link/merge review screens live in HQ People (not Closer).
+- 27 Dec 2026: "(LT)" after a leg's name in genealogy PDFs means the line has enough volume to become Leadership Team; legs are saved under the plain name and LT is a separate flag shown as a badge in Monitoring.
+- 27 Dec 2026: all Log data goes into HQ Data (people, encounters, touchlog, tasks); see [[log-project]].
 
 ## Log
+- 2026-12-27 — 26-27 Dec: journal scrapped, nuskin-pull V&G sync, People as central database, LT flag
 - 2026-12-20 — weekly memory sync: Library/Content tabs to be removed, CRM funnel plan
 - 2026-12-14 — weekly memory sync: now at hq.alvacy.com (was ajthereal.github.io/hq); smaller separate apps, Studio replaces the Content tab
 - 2026-12-13 — weekly memory sync: Log shortcut button, ig column rule

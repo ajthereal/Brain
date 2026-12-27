@@ -1,7 +1,7 @@
 ---
 type: topic
 status: active
-updated: 2026-12-06
+updated: 2026-12-27
 summary: Calendar, domain, GitHub and device references AJ uses.
 aliases: []
 links: ["[[hq]]", "[[alvacy-website]]", "[[schedule]]"]
@@ -21,7 +21,10 @@ Only iPhone and iPad; no computer (as of Oct 2026), maybe a laptop soon.
 - Does not have Claude in Chrome; do everything without it.
 - Camera: Sony a6000 with 16-50mm kit and Sony 35mm f/1.8 OSS.
 - Has a Gemini Pro (Google AI Pro) subscription; no Claude in Chrome; reminders go in the calendar, not Apple Reminders.
+- Schedules social posts through Buffer, not Metricool; told Claude to stop using Metricool for posting, kept only for metrics (Dec 2026).
+- No Claude in Chrome. Google account aj.thereal@gmail.com shows the Plus plan (24 Dec 2026).
 
 ## Log
+- 2026-12-27 — Buffer, Google plan
 - 2026-12-06 — weekly memory sync: Gemini Pro
 - 2026-11-18 — Calendar ID updated.
